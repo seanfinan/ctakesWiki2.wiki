@@ -53,7 +53,7 @@
 - [Annotations](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/annotation)
 
 [//]: # (### Code Modules)
-### Code Modules(Code Modules)
+### [Code Modules](Code-Modules)
 
 [//]: # (- [ctakes-assertion]&#40;ctakes-assertion&#41;)
 
