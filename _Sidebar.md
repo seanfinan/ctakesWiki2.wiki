@@ -52,44 +52,80 @@
 - [Notes](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/notes/annotated)
 - [Annotations](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/annotation)
 
-### Code Modules
+[//]: # (### Code Modules)
+### Code Modules(Code Modules)
 
-- [ctakes-assertion](ctakes-assertion)
-- [ctakes-assertion-zoner](ctakes-assertion-zoner)
-- [ctakes-chunker](ctakes-chunker)
-- [ctakes-clinical-pipeline](ctakes-clinical-pipeline)
-- [ctakes-constituency-parser](ctakes-constituency-parser)
-- [ctakes-context-tokenizer](ctakes-context-tokenizer)
-- [ctakes-core](ctakes-core)
-- [ctakes-coreference](ctakes-coreference)
-- [ctakes-dependency-parser](ctakes-dependency-parser)
-- [ctakes-dictionary-lookup](ctakes-dictionary-lookup)
-- [ctakes-dictionary-lookup-fast](ctakes-dictionary-lookup-fast)
-- [ctakes-distribution](ctakes-distribution)
-- [ctakes-dockhand](ctakes-dockhand)
-- [ctakes-drug-ner](ctakes-drug-ner)
-- [ctakes-examples](ctakes-examples)
-- [ctakes-fhir](ctakes-fhir)
-- [ctakes-gui](ctakes-gui)
-- [ctakes-lvg](ctakes-lvg)
-- [ctakes-mastif-zoner](ctakes-mastif-zoner)
-- [ctakes-ne-contexts](ctakes-ne-contexts)
-- [ctakes-pbj](ctakes-pbj)
-- [ctakes-pos-tagger](ctakes-pos-tagger)
-- [ctakes-preprocessor](ctakes-preprocessor)
-- [ctakes-regression-test](ctakes-regression-test)
-- [ctakes-relation-extractor](ctakes-relation-extractor)
-- [ctakes-side-effect](ctakes-side-effect)
-- [ctakes-smoking-status](ctakes-smoking-status)
-- [ctakes-template-filler](ctakes-template-filler)
-- [ctakes-temporal](ctakes-temporal)
-- [ctakes-tiny-rest](ctakes-tiny-rest)
-- [ctakes-type-system](ctakes-type-system)
-- [ctakes-utils](ctakes-utils)
-- [ctakes-web-rest](ctakes-web-rest)
-- [ctakes-ytex](ctakes-ytex)
-- [ctakes-ytex-uima](ctakes-ytex-uima)
-- [ctakes-ytex-web](ctakes-ytex-web)
+[//]: # (- [ctakes-assertion]&#40;ctakes-assertion&#41;)
+
+[//]: # (- [ctakes-assertion-zoner]&#40;ctakes-assertion-zoner&#41;)
+
+[//]: # (- [ctakes-chunker]&#40;ctakes-chunker&#41;)
+
+[//]: # (- [ctakes-clinical-pipeline]&#40;ctakes-clinical-pipeline&#41;)
+
+[//]: # (- [ctakes-constituency-parser]&#40;ctakes-constituency-parser&#41;)
+
+[//]: # (- [ctakes-context-tokenizer]&#40;ctakes-context-tokenizer&#41;)
+
+[//]: # (- [ctakes-core]&#40;ctakes-core&#41;)
+
+[//]: # (- [ctakes-coreference]&#40;ctakes-coreference&#41;)
+
+[//]: # (- [ctakes-dependency-parser]&#40;ctakes-dependency-parser&#41;)
+
+[//]: # (- [ctakes-dictionary-lookup]&#40;ctakes-dictionary-lookup&#41;)
+
+[//]: # (- [ctakes-dictionary-lookup-fast]&#40;ctakes-dictionary-lookup-fast&#41;)
+
+[//]: # (- [ctakes-distribution]&#40;ctakes-distribution&#41;)
+
+[//]: # (- [ctakes-dockhand]&#40;ctakes-dockhand&#41;)
+
+[//]: # (- [ctakes-drug-ner]&#40;ctakes-drug-ner&#41;)
+
+[//]: # (- [ctakes-examples]&#40;ctakes-examples&#41;)
+
+[//]: # (- [ctakes-fhir]&#40;ctakes-fhir&#41;)
+
+[//]: # (- [ctakes-gui]&#40;ctakes-gui&#41;)
+
+[//]: # (- [ctakes-lvg]&#40;ctakes-lvg&#41;)
+
+[//]: # (- [ctakes-mastif-zoner]&#40;ctakes-mastif-zoner&#41;)
+
+[//]: # (- [ctakes-ne-contexts]&#40;ctakes-ne-contexts&#41;)
+
+[//]: # (- [ctakes-pbj]&#40;ctakes-pbj&#41;)
+
+[//]: # (- [ctakes-pos-tagger]&#40;ctakes-pos-tagger&#41;)
+
+[//]: # (- [ctakes-preprocessor]&#40;ctakes-preprocessor&#41;)
+
+[//]: # (- [ctakes-regression-test]&#40;ctakes-regression-test&#41;)
+
+[//]: # (- [ctakes-relation-extractor]&#40;ctakes-relation-extractor&#41;)
+
+[//]: # (- [ctakes-side-effect]&#40;ctakes-side-effect&#41;)
+
+[//]: # (- [ctakes-smoking-status]&#40;ctakes-smoking-status&#41;)
+
+[//]: # (- [ctakes-template-filler]&#40;ctakes-template-filler&#41;)
+
+[//]: # (- [ctakes-temporal]&#40;ctakes-temporal&#41;)
+
+[//]: # (- [ctakes-tiny-rest]&#40;ctakes-tiny-rest&#41;)
+
+[//]: # (- [ctakes-type-system]&#40;ctakes-type-system&#41;)
+
+[//]: # (- [ctakes-utils]&#40;ctakes-utils&#41;)
+
+[//]: # (- [ctakes-web-rest]&#40;ctakes-web-rest&#41;)
+
+[//]: # (- [ctakes-ytex]&#40;ctakes-ytex&#41;)
+
+[//]: # (- [ctakes-ytex-uima]&#40;ctakes-ytex-uima&#41;)
+
+[//]: # (- [ctakes-ytex-web]&#40;ctakes-ytex-web&#41;)
 
 ### General
 
