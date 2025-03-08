@@ -5,11 +5,13 @@ Apache cTAKES has a collection of different code modules, each handling differen
 ```mermaid
 flowchart TB
     NoWriter1@{ shape: lean-r, label: "No Default Writer" }
+    NoWriter11@{ shape: lean-r, label: "No Default Writer" }
     NoWriter2@{ shape: lean-r, label: "No Default Writer" }
     NoWriter3@{ shape: lean-r, label: "No Default Writer" }
     NoWriter4@{ shape: lean-r, label: "No Default Writer" }
     classDef DashBorder fill: #FFE2E2, stroke: #FF0000, stroke-dasharray: 5 5;
     class NoWriter1 DashBorder;
+    class NoWriter11 DashBorder;
     class NoWriter2 DashBorder;
     class NoWriter3 DashBorder;
     class NoWriter4 DashBorder;
@@ -29,7 +31,25 @@ flowchart TB
     ConditionTK --> GenericTK[Tag Generic Entities]
     GenericTK --> SubjectTK[Assign Entity Subject]
     end
-    SubjectTK -.-> NoWriter1
+    %%      SECTIONED CLINICAL PIPELINE
+    subgraph SECTIONED["`**Sectioned Clinical Pipeline**`"]
+    Reader2(Read Files)
+    Reader2 --> Sectionize[Split and Normalize Sections]
+    Sectionize --> Paragraph[Split Paragraphs]
+    Paragraph --> SentDetecter2[Split Sentences, AI]
+    SentDetecter2 --> Lister[Split Lists]
+    Lister --> Tokenizers2[Split Tokens]
+    Tokenizers2 --> POSTagger2[Assign Parts of Speech]
+    POSTagger2 --> Chunker2[Group Context Chunks]
+    Chunker2 --> NER2[Find and Normalize Entities]
+    NER2 --> PolarityTK2[Tag Negated Entities]
+    PolarityTK2 --> UncertaintyTK2[Tag Uncertainty Entities]
+    UncertaintyTK2 --> HistoryTK2[Assign Entity History]
+    HistoryTK2 --> ConditionTK2[Tag Conditional Entities]
+    ConditionTK2 --> GenericTK2[Tag Generic Entities]
+    GenericTK2 --> SubjectTK2[Assign Entity Subject]
+    end
+    SubjectTK2 -.-> NoWriter11
     %%      RELATIONS
     subgraph RELATIONS ["`**Relation sub-Pipeline**`"]
     DegreeOf[Relate Entity Severities]
@@ -57,6 +77,7 @@ flowchart TB
     CorefQ{Coreferences?}
     Stop@{ shape: dbl-circ, label: "Stop" }
     SubjectTK --> RelationsQ
+    SubjectTK2 --> RelationsQ
     LocationOf --> TemporalQ
     EELinks --> CorefQ
     RelationsQ -- Yes --> RELATIONS
@@ -65,6 +86,7 @@ flowchart TB
     TemporalQ -- No --> CorefQ
     CorefQ -- Yes --> COREF
     CorefQ -- No --> Stop
-    style TEMPORAL fill:#333333,stroke:#FFFFFF,stroke-width:2px
+    style DEFAULT fill:#C6FFAF
+    style SECTIONED fill:#B6FF99
 
 ```
