@@ -19,7 +19,7 @@
 Piper files containing pipelines that do not detect Sections or Lists.  
 | Name | Description |
 |---|---|
-|[Cnlpt Negation](ctakes-examples-ctakes_cnlpt_py#Cnlpt-Negation)|This is an example piper file that will spin up a complete pbj pipeline.|
+|[Default Clinical Pipeline](Default-Clinical-Pipeline)| Simplest pipeline packaged with cTAKES, with entities, and simple entity attributes such as normalized codes and negation.
 |[Default Advanced Pipeline](ctakes-coreference#Default-Advanced-Pipeline)| Pipeline with degree-of and location-of relations, events, times, temporal relations, document creation time relations and coreferences.|
 |[Default Coref Pipeline](ctakes-coreference#Default-Coref-Pipeline)| Pipeline with  coreference resolution.|
 |[Default Fast Pipeline](ctakes-clinical-pipeline#Default-Fast-Pipeline)| Commands and parameters to create a plaintext document processing pipeline with UMLS entity lookup.|
@@ -32,6 +32,7 @@ Piper files containing pipelines that do not detect Sections or Lists.
 |[Full Tokenizer Pipeline](ctakes-core#Full-Tokenizer-Pipeline)| Commands and parameters for a small tokenization pipeline with sections, paragraphs and lists.|
 |[Pbj Starter](ctakes-pbj#Pbj-Starter)|  This is a piper file that will perform initial steps required for running a ctakes-pbj pipeline.|
 |[Pbj Stopper](ctakes-pbj#Pbj-Stopper)|  This is a piper file that will perform final steps required for stopping a ctakes-pbj pipeline.|
+|[Cnlpt Negation](ctakes-examples-ctakes_cnlpt_py#Cnlpt-Negation)|This is an example piper file that will spin up a complete pbj pipeline.|
 
 ## Partial Pipelines
 
