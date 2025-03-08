@@ -15,7 +15,7 @@ flowchart TB
     class NoWriter2 DashBorder;
     class NoWriter3 DashBorder;
     class NoWriter4 DashBorder;
-    classDef NonDefN stroke: #003AFF, stroke-dasharray: 5 1;
+    classDef NonDefN fill: #DDF7FF, stroke: #003AFF, stroke-dasharray: 5 2;
     Documents@{ shape: docs, label: "Document Files" }
     %%      DEFAULT CLINICAL PIPELINE
     subgraph DEFAULT["`**Default Clinical Pipeline**`"]
@@ -94,7 +94,7 @@ flowchart TB
     TemporalQ -- No --> CorefQ
     CorefQ -- Yes --> COREF
     CorefQ -- No --> Stop
-    style DEFAULT fill:#C6FFAF
-    style SECTIONED fill:#B6FF99
+    style DEFAULT fill:#E4FFDD
+    style SECTIONED fill:#DDFFF0
 
 ```
