@@ -51,7 +51,7 @@ flowchart TB
     ConditionTK2 --> GenericTK2[Tag Generic Entities]
     GenericTK2 --> SubjectTK2[Assign Entity Subject]
     end
-    SubjectTK2 -..-> NoWriter11
+    SubjectTK2 -.-> NoWriter11
     %%      RELATIONS
     subgraph RELATIONS ["`**Relation sub-Pipeline**`"]
     DegreeOf[Relate Entity Severities]
@@ -84,8 +84,8 @@ flowchart TB
     TemporalQ{Temporal?}
     CorefQ{Coreferences?}
     Stop@{ shape: dbl-circ, label: "Stop" }
-    SubjectTK --> RelationsQ
-    SubjectTK2 --> RelationsQ
+    SubjectTK ---> RelationsQ
+    SubjectTK2 ---> RelationsQ
     LocationOf --> TemporalQ
     EELinks --> CorefQ
     RelationsQ -- Yes --> RELATIONS
