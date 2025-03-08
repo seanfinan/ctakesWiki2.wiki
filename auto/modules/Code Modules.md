@@ -9,7 +9,10 @@ flowchart TB
     NoWriter3@{ shape: lean-r, label: "`__No Default Writer__`" }
     NoWriter4@{ shape: lean-r, label: "`__No Default Writer__`" }
     classDef DashBorder color: #FF0000, fill: #FFE2E2, stroke-dasharray: 5 5;
-    class NoWriter1, NoWriter2, NoWriter3, NoWriter4 DashBorder;
+    class NoWriter1 DashBorder;
+    class NoWriter2 DashBorder;
+    class NoWriter3 DashBorder;
+    class NoWriter4 DashBorder;
     Documents@{ shape: docs, label: "Document Files" }
     %%      DEFAULT CLINICAL PIPELINE
     subgraph DEFAULT["`**Default Clinical Pipeline**`"]
