@@ -30,7 +30,7 @@ flowchart TB
     ConditionTK --> GenericTK[Assign Generic]
     GenericTK --> SubjectTK[Assign Subject]
     end
-    SubjectTK -...-> NoWriter1
+    SubjectTK -.-> NoWriter1
     %%      RELATIONS
     subgraph RELATIONS ["`**Relation sub-Pipeline**`"]
     %% direction TB
