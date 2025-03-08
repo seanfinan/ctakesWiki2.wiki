@@ -16,42 +16,38 @@ flowchart TB
     Documents@{ shape: docs, label: "Document Files" }
     %%      DEFAULT CLINICAL PIPELINE
     subgraph DEFAULT["`**Default Clinical Pipeline**`"]
-    %% direction TB
     Reader(Read Files)
-    Reader --> SentDetecter[Find Sentences]
-    SentDetecter --> Tokenizers[Find Tokens]
+    Reader --> SentDetecter[Split Sentences]
+    SentDetecter --> Tokenizers[Split Tokens]
     Tokenizers --> POSTagger[Assign Parts of Speech]
-    POSTagger --> Chunker[Find Chunks]
+    POSTagger --> Chunker[Group Context Chunks]
     Chunker --> NER[Find and Normalize Entities]
-    NER --> PolarityTK[Assign Negation]
-    PolarityTK --> UncertaintyTK[Assign Uncertainty]
-    UncertaintyTK --> HistoryTK[Assign History]
-    HistoryTK --> ConditionTK[Assign Conditional]
-    ConditionTK --> GenericTK[Assign Generic]
-    GenericTK --> SubjectTK[Assign Subject]
+    NER --> PolarityTK[Tag Negated Entities]
+    PolarityTK --> UncertaintyTK[Tag Uncertainty Entities]
+    UncertaintyTK --> HistoryTK[Assign Entity History]
+    HistoryTK --> ConditionTK[Tag Conditional Entities]
+    ConditionTK --> GenericTK[Tag Generic Entities]
+    GenericTK --> SubjectTK[Assign Entity Subject]
     end
     SubjectTK -.-> NoWriter1
     %%      RELATIONS
     subgraph RELATIONS ["`**Relation sub-Pipeline**`"]
-    %% direction TB
-    DegreeOf[Find Severity]
-    DegreeOf --> LocationOf[Find Location]
+    DegreeOf[Relate Entity Severities]
+    DegreeOf --> LocationOf[Relate Entity Anatomic Locations]
     end
     LocationOf -.-> NoWriter2
     %%      TEMPORAL 
     subgraph TEMPORAL ["`**Temporal sub-Pipeline**`"]
-    %% direction TB
-    Events[Find Time Events]
+    Events[Find Temporal Events]
     Events --> Timex[Find Times]
-    Timex --> DTR["Find Event-Doc Time Relations"]
-    DTR --> ETLinks["Find Event-Time Relations"]
-    ETLinks --> EELinks["Find Event-Event Relations"]
+    Timex --> DTR["Relate Events to Doc Time"]
+    DTR --> ETLinks["Relate Events to Times"]
+    ETLinks --> EELinks["Relate Events to Events"]
     end
     EELinks -.-> NoWriter3
     %%      COREF
     subgraph COREF ["`**Coreferences sub-Pipeline**`"]
-    %% direction TB
-    Corefs[Find Coreferences]
+    Corefs[Identify Coreferent Entities]
     end
     Corefs -.-> NoWriter4
     %%     TIE IT ALL TOGETHER
@@ -69,4 +65,6 @@ flowchart TB
     TemporalQ -- No --> CorefQ
     CorefQ -- Yes --> COREF
     CorefQ -- No --> Stop
+    style TEMPORAL fill:#333333,stroke:#FFFFFF,stroke-width:2px
+
 ```
