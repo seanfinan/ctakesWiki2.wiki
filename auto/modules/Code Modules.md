@@ -5,9 +5,9 @@ Apache cTAKES has a collection of different code modules, each handling differen
 ```mermaid
 flowchart TB
     NoWriter1@{ shape: lean-r, label: "No Default Writer" }
-    NoWriter2@{ shape: lean-r, label: "`__No Default Writer__`" }
-    NoWriter3@{ shape: lean-r, label: "`__No Default Writer__`" }
-    NoWriter4@{ shape: lean-r, label: "`__No Default Writer__`" }
+    NoWriter2@{ shape: lean-r, label: "No Default Writer" }
+    NoWriter3@{ shape: lean-r, label: "No Default Writer" }
+    NoWriter4@{ shape: lean-r, label: "No Default Writer" }
     classDef DashBorder fill: #FFE2E2, stroke: #FF0000, stroke-dasharray: 5 5;
     class NoWriter1 DashBorder;
     class NoWriter2 DashBorder;
@@ -30,7 +30,7 @@ flowchart TB
     ConditionTK --> GenericTK[Assign Generic]
     GenericTK --> SubjectTK[Assign Subject]
     end
-    SubjectTK -.-> NoWriter1
+    SubjectTK -...-> NoWriter1
     %%      RELATIONS
     subgraph RELATIONS ["`**Relation sub-Pipeline**`"]
     %% direction TB
