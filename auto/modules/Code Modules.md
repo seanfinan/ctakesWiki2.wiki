@@ -39,8 +39,14 @@ flowchart TB
     ETLinks --> EELinks["Find Event-Event Relations"]
     end
     EELinks -.-> NoWriter3("`__No Default Writer__`") 
-
-    Stop1@{ shape: dbp-circ, label: "Stop" }
+    %%      COREF
+    subgraph COREF ["Coreferences sub-Pipeline"]
+    %% direction TB
+    Corefs[Find Coreferences]
+    end
+    Corefs -.-> NoWriter4("`__No Default Writer__`") 
+    LocationOf -.-> NoWriter2("`__No Default Writer__`")
+    Stop1@{ shape: dbl-circ, label: "Stop" }
     DEFAULT --> RelationsQ{Relations?}
     RelationsQ -- No --> Stop1
     RelationsQ -- Yes --> RELATIONS
@@ -49,6 +55,5 @@ flowchart TB
     TemporalQ -- Yes --> TEMPORAL
     DEFAULT --> CorefQ{Coreferences?}
     CorefQ -- No --> Stop1
-
-
+    CorefQ -- Yes --> COREF
 ```
