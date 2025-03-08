@@ -19,7 +19,7 @@ flowchart TB
     Documents@{ shape: docs, label: "Document Files" }
     %%      DEFAULT CLINICAL PIPELINE
     subgraph DEFAULT["`**Default Clinical Pipeline**`"]
-    Reader(Read Files)
+    Reader(Read Patient Dir Files)
     Reader --> SentDetecter[Split Sentences]
     SentDetecter --> Tokenizers[Split Tokens]
     Tokenizers --> POSTagger[Assign Parts of Speech]
@@ -35,7 +35,7 @@ flowchart TB
     SubjectTK -.-> NoWriter1
     %%      SECTIONED CLINICAL PIPELINE
     subgraph SECTIONED["`**Sectioned Clinical Pipeline**`"]
-    Reader2(Read Files)
+    Reader2(Read Patient Dir Files)
     Reader2 --> Sectionize[Split and Normalize Sections]
     Sectionize --> Paragraph[Split Paragraphs]
     Paragraph --> SentDetecter2[Split Sentences, AI]
@@ -94,7 +94,7 @@ flowchart TB
     TemporalQ -- No --> CorefQ
     CorefQ -- Yes --> COREF
     CorefQ -- No --> Stop
-    style DEFAULT fill:#E4FFDD
+    style DEFAULT fill:#CCFFB5
     style SECTIONED fill:#DDFFF0
 
 ```
