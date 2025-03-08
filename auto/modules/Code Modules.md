@@ -51,7 +51,7 @@ flowchart TB
     ConditionTK2 --> GenericTK2[Tag Generic Entities]
     GenericTK2 --> SubjectTK2[Assign Entity Subject]
     end
-    SubjectTK2 -...-> NoWriter11
+    SubjectTK2 -..-> NoWriter11
     %%      RELATIONS
     subgraph RELATIONS ["`**Relation sub-Pipeline**`"]
     DegreeOf[Relate Entity Severities]
