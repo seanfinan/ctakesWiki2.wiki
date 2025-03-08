@@ -8,7 +8,7 @@ flowchart TB
     NoWriter2@{ shape: lean-r, label: "`__No Default Writer__`" }
     NoWriter3@{ shape: lean-r, label: "`__No Default Writer__`" }
     NoWriter4@{ shape: lean-r, label: "`__No Default Writer__`" }
-    classDef DashBorder stroke-dasharray: 5 5, color: #FF0000, fill: #FFE2E2;
+    classDef DashBorder color: #FF0000, fill: #FFE2E2, stroke-dasharray: 5 5;
     class NoWriter1, NoWriter2, NoWriter3, NoWriter4 DashBorder;
     Documents@{ shape: docs, label: "Document Files" }
     %%      DEFAULT CLINICAL PIPELINE
