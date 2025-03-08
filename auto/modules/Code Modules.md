@@ -4,6 +4,12 @@ Apache cTAKES has a collection of different code modules, each handling differen
 
 ```mermaid
 flowchart TB
+    NoWriter1@{ shape: lean-r, label: "`__No Default Writer__`" } 
+    NoWriter2@{ shape: lean-r, label: "`__No Default Writer__`" } 
+    NoWriter3@{ shape: lean-r, label: "`__No Default Writer__`" } 
+    NoWriter4@{ shape: lean-r, label: "`__No Default Writer__`" } 
+    classDef DashBorder stroke-dasharray: 5 5, color: #FF0000, fill: #FFE2E2
+    class NoWriter1, NoWriter2, NoWriter3, NoWriter4 DashBorder
     Documents@{ shape: docs, label: "Document Files" }
     %%      DEFAULT CLINICAL PIPELINE
     subgraph DEFAULT["`**Default Clinical Pipeline**`"]
@@ -21,14 +27,14 @@ flowchart TB
     ConditionTK --> GenericTK[Assign Generic]
     GenericTK --> SubjectTK[Assign Subject]
     end
-    SubjectTK -.-> NoWriter1("`__No Default Writer__`") 
+    SubjectTK -.-> NoWriter1
     %%      RELATIONS
     subgraph RELATIONS ["`**Relation sub-Pipeline**`"]
     %% direction TB
     DegreeOf[Find Severity]
     DegreeOf --> LocationOf[Find Location]
     end
-    LocationOf -.-> NoWriter2("`__No Default Writer__`")
+    LocationOf -.-> NoWriter2
     %%      TEMPORAL 
     subgraph TEMPORAL ["`**Temporal sub-Pipeline**`"]
     %% direction TB
@@ -38,13 +44,13 @@ flowchart TB
     DTR --> ETLinks["Find Event-Time Relations"]
     ETLinks --> EELinks["Find Event-Event Relations"]
     end
-    EELinks -.-> NoWriter3("`__No Default Writer__`") 
+    EELinks -.-> NoWriter3
     %%      COREF
     subgraph COREF ["`**Coreferences sub-Pipeline**`"]
     %% direction TB
     Corefs[Find Coreferences]
     end
-    Corefs -.-> NoWriter4("`__No Default Writer__`") 
+    Corefs -.-> NoWriter4
     %%     TIE IT ALL TOGETHER
     Documents -.-> DEFAULT
     RelationsQ{Relations?}
