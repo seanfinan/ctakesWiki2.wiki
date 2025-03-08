@@ -16,6 +16,7 @@ flowchart TB
     class NoWriter3 DashBorder;
     class NoWriter4 DashBorder;
     classDef NonDefault stroke: #003AFF;
+    
     Documents@{ shape: docs, label: "Document Files" }
     %%      DEFAULT CLINICAL PIPELINE
     subgraph DEFAULT["`**Default Clinical Pipeline**`"]
