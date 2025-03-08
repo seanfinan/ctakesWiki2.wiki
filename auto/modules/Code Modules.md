@@ -52,6 +52,8 @@ flowchart TB
     CorefQ{Coreferences?}
     Stop@{ shape: dbl-circ, label: "Stop" }
     SubjectTK --> RelationsQ
+    LocationOf --> TemporalQ
+    EELinks --> CorefQ
     RelationsQ -- Yes --> RELATIONS
     RelationsQ -- No --> TemporalQ
     TemporalQ -- Yes --> TEMPORAL
