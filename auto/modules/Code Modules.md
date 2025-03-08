@@ -4,11 +4,11 @@ Apache cTAKES has a collection of different code modules, each handling differen
 
 ```mermaid
 flowchart TB
-    NoWriter1@{ shape: lean-r, label: "`__No Default Writer__`" }
+    NoWriter1@{ shape: lean-r, label: "No Default Writer" }
     NoWriter2@{ shape: lean-r, label: "`__No Default Writer__`" }
     NoWriter3@{ shape: lean-r, label: "`__No Default Writer__`" }
     NoWriter4@{ shape: lean-r, label: "`__No Default Writer__`" }
-    classDef DashBorder color: #FF0000, fill: #FFE2E2, stroke-dasharray: 5 5;
+    classDef DashBorder fill: #FFE2E2, stroke: #FF0000, stroke-dasharray: 5 5;
     class NoWriter1 DashBorder;
     class NoWriter2 DashBorder;
     class NoWriter3 DashBorder;
