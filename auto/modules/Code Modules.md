@@ -40,7 +40,7 @@ flowchart TB
     end
     EELinks -.-> NoWriter3("`__No Default Writer__`") 
 
-    Stop1@{ shape: dbp-circ label: "Stop" }
+    Stop1@{ shape: dbp-circ, label: "Stop" }
     DEFAULT --> RelationsQ{Relations?}
     RelationsQ -- No --> Stop1
     RelationsQ -- Yes --> RELATIONS
