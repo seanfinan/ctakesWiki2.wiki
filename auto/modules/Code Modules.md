@@ -31,6 +31,7 @@ flowchart TB
     ConditionTK --> GenericTK[Tag Generic Entities]
     GenericTK --> SubjectTK[Assign Entity Subject]
     end
+    SubjectTK -.-> NoWriter1
     %%      SECTIONED CLINICAL PIPELINE
     subgraph SECTIONED["`**Sectioned Clinical Pipeline**`"]
     Reader2(Read Files)
@@ -72,6 +73,7 @@ flowchart TB
     Corefs -.-> NoWriter4
     %%     TIE IT ALL TOGETHER
     Documents -.-> DEFAULT
+    Documents -.-> SECTIONED
     RelationsQ{Relations?}
     TemporalQ{Temporal?}
     CorefQ{Coreferences?}
