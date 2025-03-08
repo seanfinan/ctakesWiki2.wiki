@@ -5,9 +5,10 @@ Apache cTAKES has a collection of different code modules, each handling differen
 ```mermaid
 flowchart TB
     Documents@{ shape: docs, label: "Document Files" }
+    %%      DEFAULT CLINICAL PIPELINE
     Documents -.-> Reader(Read Files)
-    subgraph Default Clinical Pipeline
-    direction TB
+    subgraph "Default Clinical Pipeline"
+    %% direction TB
     Reader --> SentDetecter[Find Sentences]
     SentDetecter --> Tokenizers[Find Tokens]
     Tokenizers --> POSTagger[Assign Parts of Speech]
@@ -21,14 +22,16 @@ flowchart TB
     GenericTK --> SubjectTK[Assign Subject]
     end
     SubjectTK -.-> NoWriter1("`__No Default Writer__`") 
-    subgraph Default Relation Pipeline
-    direction TB
+    %%      RELATIONS
+    subgraph "Relation sub-Pipeline"
+    %% direction TB
     DegreeOf[Find Severity]
     DegreeOf --> LocationOf[Find Location]
     end
-    LocationOf -.-> NoWriter2("`__No Default Writer__`") 
-    subgraph Default Relation Temporal Pipeline
-    direction TB
+    LocationOf -.-> NoWriter2("`__No Default Writer__`")
+    %%      TEMPORAL 
+    subgraph "Temporal sub-Pipeline"
+    %% direction TB
     Events[Find Time Events]
     Events --> Timex[Find Times]
     Timex --> DTR["Find Event-Doc Time Relations"]
@@ -37,19 +40,15 @@ flowchart TB
     end
     EELinks -.-> NoWriter3("`__No Default Writer__`") 
 
-
-    Default Clinical Pipeline --> Relations{Default Relation Pipeline}
-    Relations -- No --> Stop1@{ shape: dbp-circ label: "Stop" }
-    Relations -- Yes --> Default Relation Pipeline
-    Default Clinical Pipeline --> RelTemp{Default Relation Temporal Pipeline}
-    RelTemp -- No --> Stop1
-    RelTemp -- Yes --> Default Relation Pipeline
-    Default Clinical Pipeline --> RelTempCo{Default Relation Coref Pipeline}
-    RelTempCo -- No --> Stop1
-    RelTempCo -- Yes --> Default Relation Pipeline
-    Default Clinical Pipeline --> FullPipe{Full Pipeline}
-    FullPipe -- No --> Stop1
-    FullPipe -- Yes --> Default Relation Pipeline
+    Stop1@{ shape: dbp-circ label: "Stop" }
+    "Default Clinical Pipeline" --> RelationsQ{Relations?}
+    RelationsQ -- No --> Stop1
+    RelationsQ -- Yes --> "Relation sub-Pipeline"
+    "Default Clinical Pipeline" --> TemporalQ{Temporal?}
+    TemporalQ -- No --> Stop1
+    TemporalQ -- Yes --> "Temporal sub-Pipeline"
+    "Default Clinical Pipeline" --> CorefQ{Coreferences?}
+    CorefQ -- No --> Stop1
 
 
 ```
