@@ -6,9 +6,9 @@ Apache cTAKES has a collection of different code modules, each handling differen
 flowchart TB
     Documents@{ shape: docs, label: "Document Files" }
     %%      DEFAULT CLINICAL PIPELINE
-    Documents -.-> Reader(Read Files)
     subgraph DEFAULT["Default Clinical Pipeline"]
     %% direction TB
+    Reader(Read Files)
     Reader --> SentDetecter[Find Sentences]
     SentDetecter --> Tokenizers[Find Tokens]
     Tokenizers --> POSTagger[Assign Parts of Speech]
@@ -45,6 +45,8 @@ flowchart TB
     Corefs[Find Coreferences]
     end
     Corefs -.-> NoWriter4("`__No Default Writer__`") 
+    %%     TIE IT ALL TOGETHER
+    Documents -.-> DEFAULT
     Stop1@{ shape: dbl-circ, label: "Stop" }
     SubjectTK --> RelationsQ{Relations?}
     RelationsQ -- No --> Stop1
@@ -55,4 +57,6 @@ flowchart TB
     SubjectTK --> CorefQ{Coreferences?}
     CorefQ -- No --> Stop1
     CorefQ -- Yes --> COREF
+    LocationOf --> TemporalQ
+    EELinks --> CorefQ
 ```
