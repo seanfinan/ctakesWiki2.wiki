@@ -15,6 +15,7 @@ flowchart TB
     class NoWriter2 DashBorder;
     class NoWriter3 DashBorder;
     class NoWriter4 DashBorder;
+    classDef NonDefault stroke: #003AFF;
     Documents@{ shape: docs, label: "Document Files" }
     %%      DEFAULT CLINICAL PIPELINE
     subgraph DEFAULT["`**Default Clinical Pipeline**`"]
@@ -72,6 +73,11 @@ flowchart TB
     end
     Corefs -.-> NoWriter4
     %%     TIE IT ALL TOGETHER
+    class Sectionize NonDefault;
+    class Paragraph NonDefault;
+    class SentDetecter NonDefault;
+    class SentDetecter2 NonDefault;
+    class Lister NonDefault;
     Documents -.-> DEFAULT
     Documents -.-> SECTIONED
     RelationsQ{Relations?}
