@@ -45,15 +45,14 @@ flowchart TB
     Corefs[Find Coreferences]
     end
     Corefs -.-> NoWriter4("`__No Default Writer__`") 
-    LocationOf -.-> NoWriter2("`__No Default Writer__`")
     Stop1@{ shape: dbl-circ, label: "Stop" }
-    DEFAULT --> RelationsQ{Relations?}
+    SubjectTK --> RelationsQ{Relations?}
     RelationsQ -- No --> Stop1
     RelationsQ -- Yes --> RELATIONS
-    DEFAULT --> TemporalQ{Temporal?}
+    SubjectTK --> TemporalQ{Temporal?}
     TemporalQ -- No --> Stop1
     TemporalQ -- Yes --> TEMPORAL
-    DEFAULT --> CorefQ{Coreferences?}
+    SubjectTK --> CorefQ{Coreferences?}
     CorefQ -- No --> Stop1
     CorefQ -- Yes --> COREF
 ```
