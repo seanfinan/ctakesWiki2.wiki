@@ -3,7 +3,7 @@
 Apache cTAKES has a collection of different code modules, each handling different aspects of clinical NLP.
 
 ```mermaid
-flowchart LR
+flowchart TB
     Documents@{ shape: docs, label: "Document Files" }
     Documents -.-> Reader(Read Files)
     subgraph Default Clinical Pipeline
