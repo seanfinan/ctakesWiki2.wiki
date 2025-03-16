@@ -1,4 +1,4 @@
-[[/images/ctakes_logo.jpg|Apache cTAKES]]
+[[/images/ctakes_logo.jpg|Apache cTAKES]](Home)
 
 
 ### [Home](Home)

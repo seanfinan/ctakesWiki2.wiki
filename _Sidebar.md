@@ -1,7 +1,7 @@
-[[/images/ctakes_logo.jpg|Apache cTAKES]]
+[[/images/ctakes_logo.jpg|Apache cTAKES]](Home)
 
 
-### [Home](Home)
+## [Home](Home)
 
 - **[New in v6](Differences+between+5.0+and+6.0)**
 - [New in v5](Differences+between+4.0+and+5.0)
@@ -14,11 +14,16 @@
 - [Shell Scripts](Shell+Scripts)
 - [Code classes](Code-Classes)
 
-### Pipelines
+## [Pipelines](Pipeline-Diagrams)
 
-- **[Pipeline Introduction](Default-Clinical-Pipeline)**
-- [Piper File Introduction](Piper+Files)
-- [Piper File List](Piper+File+List)
+[//]: # (### Pipelines)
+
+[//]: # ()
+[//]: # (- **[Pipeline Introduction]&#40;Default-Clinical-Pipeline&#41;**)
+
+[//]: # (- [Piper File Introduction]&#40;Piper+Files&#41;)
+
+[//]: # (- [Piper File List]&#40;Piper+File+List&#41;)
 
 ### GUI Tools
 

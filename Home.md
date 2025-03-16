@@ -30,15 +30,11 @@ We encourage people from all backgrounds to get involved! (link)
 <br>
 
 ## Supported Environments
-1. **Java 8 or Java 11** is required to run cTAKES 5. **Java 17** is required to run cTAKES 6.  Run this command to check your Java version:
+1. **Java 17** is required to run cTAKES 6 and higher.  **Java 8 or Java 11** is required to run cTAKES 5.  Run this command to check your Java version:
 ```
 java -version
 ```
-2. **Maven 3** is required to build cTAKES. Run this to command to check your Maven version:
-```
-mvn -version
-```
-3. A license for the [Unified Medical Language System (UMLS)](https://www.nlm.nih.gov/research/umls/index.html)
+3. A license for the National Library of Medicine's [Unified Medical Language System (UMLS)](https://www.nlm.nih.gov/research/umls/index.html)
    is required to use the named entity recognition module (dictionary lookup) with the default dictionary.
 4. **Python 3** is required to use cTAKES [Python Bridge to Java (PBJ)](ctakes-pbj).
    Run this to command to check your Python version:
@@ -46,35 +42,49 @@ mvn -version
 python -V
 ```
 
+<br/>
+-> Maven is only required to build ctakes.  It is not required to run the binary.  This distinction needs to be made.
+
+
+2. Apache **Maven 3** is required to build cTAKES. Run this to command to check your Maven version:
+```
+mvn -version
+```
+
+
 
 <br/>
 
 
 ## Getting Started
 
-### New Users
+### New Users (Non-Developers)
 
-The easiest way for new users to get a jump start running cTAKES is to use the [Standard Pipeline Installation Facility]().
-The Standard Pipeline Installation Facility is a tool that can install cTAKES configured to run the most popular cTAKES pre-built pipelines.
-You can then use the [Piper File Submitter](Piper+File+Submitter) GUI to submit jobs or submit them from the command line.
-
-For access to all cTAKES capabilities, download a [zip]() or [tar.z]() file containing a fully-built installation of the most recent cTAKES release.
+For access to all cTAKES capabilities, download a pre-built copy of ctakes from the release area.  
+The names of pre-built installations follow the format [apache-ctakes-#.#.#-bin.zip]() <- link to latest release page.
+file containing a fully-built installation of the most recent cTAKES release.
 Then, after obtaining a UMLS license, use the [UMLS Package Fetcher](cTAKES+UMLS+Package+Fetcher) GUI to install a copy of the
 default dictionary for Named Entity Recognition (NER) using cTAKES Fast Dictionary Lookup.
+You can then use the [Piper File Submitter](Piper+File+Submitter) GUI to submit jobs or submit them from the command line.
+
 
 ### New Developers
 
 All source code for cTAKES versions 5+ is available from the [cTAKES GitHub repository](https://github.com/apache/ctakes).
-1. Clone this repository
+1. Clone the cTAKES code repository
 ```
 git clone https://github.com/apache/ctakes.git
 ```
 2. Open your local copy of the repository in an IDE of your choice.
-3. Find a maven Tab on your IDE
-4. Expand the Apache cTAKES option and then expand the Lifecycle folder 
+3. Find a maven Tab on your IDE.
+4. Expand the Apache cTAKES option and then expand the Lifecycle folder.
 5. Run the Maven `Compile` option. <br/>
-Optional: If you want a bundled zip with all libraries run the command `package`
-6. After your run is complete there should be a tar and zip file for ```apache-ctakes-6.0.0-SNAPSHOT-bin``` and ``` apache-ctakes-6.0.0-SNAPSHOT-src```.
+<br/><br/><br/>
+-> The above process (2-5) is to build java classes that can be run in the IDE (or java command line).
+The following steps ( package, 6-7) are to build an installation that can be distributed, run from scripts, etc.  
+They are not necessary to run ctakes.<br/>
+Optional: If you want a bundled zip with all libraries run the command `package`.
+6. After the maven process is complete there should be a tar and zip file for ```apache-ctakes-6.0.0-SNAPSHOT-bin``` and ``` apache-ctakes-6.0.0-SNAPSHOT-src```.
 7. With the ```apache-ctakes-6.0.0-SNAPSHOT-bin``` you can unzip it into a new file and start running cTAKES Programs in ```bin``` of ```apache-ctakes-6.0.0-SNAPSHOT-bin```
 
 
