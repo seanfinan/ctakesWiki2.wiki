@@ -1,4 +1,4 @@
-[![/images/ctakes_logo.jpg|Apache cTAKES]](Home)
+[[/images/ctakes_logo.jpg|Apache cTAKES]]
 
 
 ## [Home](Home)
@@ -14,7 +14,7 @@
 - [Shell Scripts](Shell+Scripts)
 - [Code classes](Code-Classes)
 
-## [Pipelines](Pipeline-Diagrams)
+## [Pipelines](Introduction-to-Pipelines)
 
 [//]: # (### Pipelines)
 
