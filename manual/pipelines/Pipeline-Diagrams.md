@@ -13,8 +13,7 @@ flowchart TB
     class NoWriter2 DashBorder;
     class NoWriter3 DashBorder;
     class NoWriter4 DashBorder;
-    classDef NonDefN fill: #DDF7FF, stroke: #003AFF;
-    
+    classDef NonDefN fill: #DDF7FF, stroke: #003AFF, stroke-dasharray: 5 2;
     Documents@{ shape: docs, label: "Document Files" }
     %%      DEFAULT CLINICAL PIPELINE
     subgraph DEFAULT["`**Default Clinical Pipeline**`"]
