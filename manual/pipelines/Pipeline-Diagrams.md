@@ -1,4 +1,10 @@
-Apache cTAKES™ has a collection of different code modules, each handling different aspects of clinical NLP.
+Apache cTAKES™ has several pre-configured pipelines,
+each capable of extracting different types of information from clinical documents.  
+
+None of the included pipelines have [Output Writers](Output+Writers). 
+Add one or more writers to a pipeline in order to see or store results.  
+See information on adding components to [Piper Files](Piper-Files) and the list of available 
+[Output Writers](Output+Writers) for more information.  
 
 ```mermaid
 flowchart TB
@@ -31,8 +37,8 @@ flowchart TB
     GenericTK --> SubjectTK[Assign Entity Subject]
     end
     SubjectTK -.-> NoWriter1
-    %%      SECTIONED CLINICAL PIPELINE
-    subgraph SECTIONED["`**Sectioned Clinical Pipeline**`"]
+    %%      SECTIONIZING CLINICAL PIPELINE
+    subgraph SECTIONED["`**Sectionizing Clinical Pipeline**`"]
     Reader2(Read Patient Dir Files)
     Reader2 --> Sectionize[Split and Normalize Sections]
     Sectionize --> Paragraph[Split Paragraphs]

@@ -1,4 +1,9 @@
-# Output Writers
+Apache cTAKES™ has many available writers that can be added to a pipeline in order to print information to standard output,
+save information to file, and store information in a database.  Different types of files can be written, 
+such as marked-up text in HTML, FHIR-formatted data, and tables containing various items.  
+Writers can be added to a pipeline using commands in a [piper file](Piper-Files).
+<br/>
+
 
 | Name | Description |
 |---|---|
@@ -35,3 +40,4 @@
 |[XMI Writer (Dir Tree)](ctakes-core#XMI-Writer-(Dir-Tree))|Writes XMI files with full representation of input text and all extracted information.|
 |[XMI Writer 2](ctakes-core#XMI-Writer-2)|Writes XMI files with full representation of input text and all extracted information.|
 |[XMI Writer 3](ctakes-ytex#XMI-Writer-3)|Writes XMI files with full representation of input text and all extracted information.|
+Table 1.  Available Output Writers.  Click on a Writer's name to see more information.
