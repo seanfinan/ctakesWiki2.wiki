@@ -1,4 +1,4 @@
-[![Apache cTAKES](/images/ctakes_logo.jpg)](Home)
+[![Apache cTAKES](images/ctakes_logo.jpg)](Home)
 
 
 ### [Home](Home)
