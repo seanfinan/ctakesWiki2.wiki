@@ -31,11 +31,11 @@ No available configuration parameters.
 ---
 ## Piper Files
 
-### Default Fast Pipeline
+### Default Clinical Pipeline
 <details>
 <summary> Commands and parameters to create a plaintext document processing pipeline with UMLS entity lookup.</summary>
 
-[Default Fast Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-clinical-pipeline/src/user/resources/org/apache/ctakes/clinical/pipeline/DefaultFastPipeline.piper)  
+[Default Clinical Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-clinical-pipeline/src/user/resources/org/apache/ctakes/clinical/pipeline/DefaultFastPipeline.piper)  
 
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a plaintext document processing pipeline with UMLS entity lookup. }}$<br>
 > <br>
@@ -64,11 +64,11 @@ No available configuration parameters.
 </details>
 
 
-### Sectioned Fast Pipeline
+### Sectionizing Clinical Pipeline
 <details>
 <summary> Commands and parameters to create a plaintext document processing pipeline with Sections, paragraphs and lists.</summary>
 
-[Sectioned Fast Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-clinical-pipeline/src/user/resources/org/apache/ctakes/clinical/pipeline/SectionedFastPipeline.piper)  
+[Sectionizing Clinical Pipeline](https://github.com/apache/ctakes/blob/main/ctakes-clinical-pipeline/src/user/resources/org/apache/ctakes/clinical/pipeline/SectionedFastPipeline.piper)  
 
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a plaintext document processing pipeline with Sections, paragraphs and lists. }}$<br>
 > <br>

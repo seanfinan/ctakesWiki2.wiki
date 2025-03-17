@@ -1,10 +1,16 @@
-Apache cTAKES™ has several pre-configured pipelines,
-each capable of extracting different types of information from clinical documents.  
+Apache cTAKES™ has several pre-configured pipelines, each capable of extracting different types of information from clinical documents.  
 
-None of the included pipelines have [Output Writers](Output+Writers). 
-Add one or more writers to a pipeline in order to see or store results.  
-See information on adding components to [Piper Files](Piper-Files) and the list of available 
-[Output Writers](Output+Writers) for more information.  
+Below is a flow diagram of what the included pipelines can do.  
+
+An exact [list of pipelines](Pipeline-List) and their corresponding [piper files](Piper-Files) can be found
+[here](Pipeline-List).  
+
+**Note:** None of the included pipelines write output. 
+Add one or more [Output Writers](Output+Writers) to [your own extended pipeline](Writing-Your-Piper-File) in order to see or store results.  
+
+See information on adding components to [piper files](Piper-Files) and the list of available [output writers](Output+Writers) for more information.  
+
+
 
 ```mermaid
 flowchart TB

@@ -7,13 +7,14 @@
 ### Pipelines
 
 - **[Introduction to Pipelines](Introduction-to-Pipelines)**
-- [Included Pipelines](Pipeline-Diagrams)
+- [Included Pipelines](Pipeline-List)
+- [Pipeline Diagrams](Pipeline-Diagrams)
 
 
 ### Piper Files
 
 - **[Introduction to Piper Files](Piper-Files)**
-- [Included Piper Files](Piper-File-List)
+
 
 
 ### Running Pipelines
