@@ -4,3 +4,22 @@ Components build a pipeline.  There are 4 general types of components:
 - Output Writers
 - Utilities
 
+
+## Creating a Collection Reader
+
+
+
+
+
+
+## Creating an Annotator
+
+
+
+
+## Creating an Ouput Writer
+
+
+
+
+## Creating a Utility

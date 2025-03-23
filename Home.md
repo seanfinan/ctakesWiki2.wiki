@@ -80,7 +80,7 @@ git clone https://github.com/apache/ctakes.git
 4. Expand the Apache cTAKES option and then expand the Lifecycle folder.
 5. Run the Maven `Compile` option. <br/>
 <br/><br/><br/>
--> The above process (2-5) is to build java classes that can be run in the IDE (or java command line).
+TODO -> The above process (2-5) is to build java classes that can be run in the IDE (or java command line).
 The following steps ( package, 6-7) are to build an installation that can be distributed, run from scripts, etc.  
 They are not necessary to run ctakes.<br/>
 Optional: If you want a bundled zip with all libraries run the command `package`.

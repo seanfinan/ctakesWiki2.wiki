@@ -7,8 +7,7 @@ There are four methods available to create custom pipelines.
 1.  [XML Descriptor files](http://uima.apache.org/downloads/releaseDocs/2.2.2-incubating/docs/html/tutorials_and_users_guides/tutorials_and_users_guides.html#ugr.tug.aae.creating_xml_descriptor) are the original method used to create pipelines in [Apache UIMA™](https://uima.apache.org/). Though self-descriptive, they are verbose and error-prone.
 2.  [Apache uimaFIT](https://uima.apache.org/uimafit.html)™ enables creation of pipelines through Java code. This greatly simplifies unit testing and experimentation.
 3.  The [PipelineBuilder](https://github.com/apache/ctakes/blob/main/ctakes-core/src/main/java/org/apache/ctakes/core/pipeline/PipelineBuilder.java) class in [ctakes-core](ctakes-core) is a simplified facade for uimaFIT™ factories and objects.
-   
-4.  Piper files are a modern equivalent of the XML descriptor files. Piper files list basic commands and parameters in an easily readable flat format.
+4.  Piper files are a modern equivalent of the XML descriptor files. Piper files consist of [basic commands](Piper-Commands) and parameters in an easily readable flat format.
 
 | Command | Parameter 1 | Parameters 2-n | Description |
 | --- | --- | --- | --- |

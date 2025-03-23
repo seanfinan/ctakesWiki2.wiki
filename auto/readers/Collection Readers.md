@@ -1,4 +1,8 @@
-# Collection Readers
+A Collection Reader is the first component in a [Pipeline](Introduction-to-Pipelines)
+that reads documents for the rest of the pipeline to process.  A reader can read documents from files on disk,
+cells in a database, lines in a file, content on the internet, text typed at a prompt, and so forth.  
+The table below contains readers that come with cTAKES.
+
 
 | Name | Description |
 |---|---|

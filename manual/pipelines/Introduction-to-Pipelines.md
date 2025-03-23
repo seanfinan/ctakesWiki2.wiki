@@ -1,10 +1,11 @@
 In cTAKES, processing of text is done in a Pipeline.  
-A pipeline is an ordered collection of components that work together, building and refining knowledge of the natural language within a document.
+A pipeline is an ordered collection of [components](Pipeline-Components) that work together, 
+building and refining knowledge of the content within a document.
 
-cTAKES contains several [pre-built pipelines](Pipeline-Diagrams),
-but users can create their own using components included with cTAKES or custom components.
+cTAKES contains several [pre-built pipelines](Pipeline-List),
+but users can create their own using [components](Pipeline-Components) included with cTAKES or custom components.
 
-The Default Clinical Pipeline is a great place for the new user of a binary installation to start.
+The Default Clinical Pipeline is a great place for a new user to start.  
 
 The Default Clinical Pipeline produces the most commonly desired output from cTAKES. This includes annotations for
 Anatomical sites, Signs/Symptoms, Procedures, Diseases/Disorders and Medications.
@@ -22,7 +23,7 @@ In cTAKES, pipelines are usually configured using [Piper Files](Piper-Files),
 which contain short commands to add [components](Pipeline-Components) to the pipeline, set values,
 and allow interaction with the user's environment.  
 <br/>  
-**TODO -> This guide should be in a how-to.**
+**TODO -> This step-by-step guide should be in a how-to.  That how-to can have a wiki link on this page.**
 
 Step-by-step guide
 ------------------

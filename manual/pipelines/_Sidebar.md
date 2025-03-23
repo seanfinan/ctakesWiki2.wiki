@@ -14,11 +14,17 @@
 ### Piper Files
 
 - **[Introduction to Piper Files](Piper-Files)**
-
+- [Piper Commands](Piper-Commands)
+  - [Setting a Collection Reader](Piper-Commands#Setting-a-Collection-Reader)
+  - [Adding an Annotator](Piper-Commands#adding-an-annotator)
+  - [Setting a Parameter Value](Piper-Commands#setting-a-parameter-value)
+  - [Loading an external Piper File](Piper-Commands#loading-an-external-piper-file)
+  - [Specifying a Directory or Package](Piper-Commands#specifying-a-directory-or-package)
 
 
 ### Running Pipelines
 
+- [Running a Pipeline](Running-a-Pipeline)
 - **[Piper File Submitter GUI](Piper-File-Submitter)**
 - [Piper File Run Scripts]()
 
