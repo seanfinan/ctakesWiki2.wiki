@@ -15,7 +15,6 @@ These updates did require code changes for compatibility with upgraded libraries
 > When you build a cTAKES installation (mvn package), log4j v2 will be included in the installation.  You can prevent this by disabling the "use-log4j" maven profile.  With the default build behavior ("use-log4j" enabled), log4j v2 jars will be placed in a config/ directory, not the lib/ directory.  This should make manual deletion easier and safer.
 <br><br>
 
-**Known Issues**
-
-- The Java Data Loader (JDL) tool within cTAKES-ytex does not work with the upgraded libraries.
-The JDL tool simply loads data written in comma-separated value (csv) or XML into a MySQL table.  If you need to perform this task, there are many newer, feature-packed and more user-friendly options freely available on the web.  A simple web search should discover available command-line tools and GUIs.
+> [!NOTE]
+> The Java Data Loader (JDL) tool within cTAKES-ytex does not work with the upgraded libraries.
+> The JDL tool simply loads data written in comma-separated value (csv) or XML into a MySQL table.  If you need to perform this task, there are many newer, feature-packed and more user-friendly options freely available on the web.  A simple web search should discover available command-line tools and GUIs.
