@@ -2,7 +2,15 @@ There are only [ten main commands](#table-of-piper-commands) that can be used in
 divided into five major functions: 
 - [Setting a Collection Reader](#setting-a-collection-reader)
 - [Adding an Annotator](#adding-an-annotator)
+  - [Add to the Pipeline](#add)
+  - [Add Last in the Pipeline](#addLast)
+  - [Add using a Description](#addDescription)
+  - [Add with a Log Message](#addLogged)
 - [Setting a Variable Value](#setting-a-variable-value)
+  - [Passing a Value to a Component](#passing-a-value-to-the-component)
+  - [Setting a Value for all Components](#set)
+  - [Allowing Command Line Specification](#cli)
+  - [Using Environment Variables](#Using-Environment-Variables)
 - [Loading an external Piper File](#loading-an-external-piper-file)
 - [Specifying a Directory or Package](#specifying-a-directory-or-package)
 
@@ -219,8 +227,8 @@ Specifying more than one value on a single line can lead to long lines that are 
 ```
 add MyAnnotatorA X=some_text Y=3 Z=array,of,values Z1=array,of,"multiple values" X1="not an array, just text"
 ```
-To increase readability, you can use the ```set``` command to specify variable values on a preceding line. 
-For instance:
+To increase readability, you can use the ```set``` command to specify variable values for all following components. 
+For instance, the following commands achieve the same result as the command line above:
 ```
 set Z=array,of,values
 set Z1=array,of,"multiple values"
@@ -228,10 +236,10 @@ set X1="not an array, just text"
 add MyAnnotatorA X=some_text Y=3
 ```
 
-In addition to saving space on single lines in a piper file, the ```set``` command can save space on multiple following lines. 
+In addition to decreasing length of a single lines in a piper file, the ```set``` command can save space on multiple following lines. 
 This is because once a variable is set, that value is used by every following component. 
-For instance, if *AnnotatorA*, *AnnotatorB*, and *AnnotatorC* all use a variable named *commonX* and you want to use the value 
-*same_value* for each, instead of using the long lines:
+For instance, if *AnnotatorA*, *AnnotatorB*, and *AnnotatorC* all use a variable named *commonX*, and you want to use the value 
+*same_value* for each.  Instead of using the repetitive lines:
 ```
 add AnnotatorA commonX=same_value
 add AnnotatorB commonX=same_value
@@ -265,10 +273,13 @@ set X=some_text Y=3 Z=array,of,values
 The command ```cli``` is an acronym for "command-line interface". 
 That full name gives a hint as to what it does.
 ```cli``` allows you to specify the value of a variable on the command line of a terminal or in a shell script 
-by passing the value as a parameter to the command used to run the piper file.  
-To use the ```cli``` command, you must know the name of the variable, 
+by passing the value as a parameter to the command used to run the piper file.  As a reference:
+```shell
+RunPiperFile -p MyPiper -m some_text
+```
+To use the ```cli``` command you need to know the name of the variable, 
 just as you would to pass the value to a component or to use the ```set``` command. 
-You also need to decide upon the name of a parameter that you would like to pass on the command line. 
+Decide upon the name of a parameter that you would like to pass on the command line. 
 Then you can use ```cli``` to inform cTAKES that the parameter names are equal. 
 For instance, to indicate that you want to set the piper parameter *myParameter* to be set using the parameter *m* 
 on the command line, you would use the line:
@@ -279,19 +290,19 @@ Then, to set the value of *myParameter* to *some_text* on the command line, (usi
 ```shell
 RunPiperFile -p MyPiper -m some_text
 ```
-This will set the value of *myParameter* to *some_text*. 
+This will set the value of *myParameter* to *some_text* during cTAKES processing. 
 Note the use of a single dash before the parameter character, ```-m```.
 
 There are currently 3 reserved letters that cannot be used with ```cli```: *p*, *i*, and *o*,
 which stand for "PiperFile", "InputDirectory" and "OutputDirectory". 
 Any other lower-case character can be used with the ```cli``` command, and as ```cli``` is case-sensitive, 
-any upper-case character can be used. Just as with the ```add``` and ```set``` commands, 
+any upper-case character can also be used. Just as with the ```add``` and ```set``` commands, 
 multiple parameters can be set on a single line:
 ```
 cli myParameter=m myOtherParameter=M
 ```
 
-Should a single character for a command-line parameter name, you can specify a word instead. 
+Should a single character not suffice for a command-line parameter name, you can specify a word instead. 
 There are two requirements that must be met for this to work.
 1. You must use the parameter prefix *++* instead of the normal prefix *-*.
 2. You must add the word-length *++* parameter after all character-length *-* parameters on the command line.
@@ -310,7 +321,7 @@ RunPiperFile -p MyPiper ++myParameter some_text
 
 Any system environment variable with the same name as a component's variable will be used, 
 unless it is overridden by a value specified with ```add```, ```set```, or  ```cli```.
-
+For instance, if you have a system environment variable named *myParameter*, cTAKES will use its value as it would any value specified in a piper file.
 
 
 ### Variable Use in Piper Commands
