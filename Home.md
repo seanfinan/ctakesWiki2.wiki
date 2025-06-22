@@ -34,8 +34,7 @@ We encourage people from all backgrounds to get involved! (link)
 ```
 java -version
 ```
-> [!NOTE]
-> If you are using an integrated development environment (IDE), please see its documentation on using Java.
+
 2. A license for the National Library of Medicine's [Unified Medical Language System (UMLS)](https://www.nlm.nih.gov/research/umls/index.html)
    is required to use the named entity recognition module (dictionary lookup) with the default dictionary.
 3. **Python 3** is required to use cTAKES [Python Bridge to Java (PBJ)](pbj_intro).
@@ -43,17 +42,14 @@ java -version
 ```
 python -V
 ```
-> [!NOTE]
-> If you are using an integrated development environment (IDE), please see its documentation on using python.
-<br/>
-### For developers:
-
-1. Apache **Maven 3** is required to build cTAKES. Run this to command to check your Maven version:
+4. Apache **Maven 3** is required if you are a developer and want to build cTAKES from its source code. Run this to command to check your Maven version:
 ```
 mvn -version
 ```
+
 > [!NOTE]
-> If you are using an integrated development environment (IDE), please see its documentation on using Apache Maven.
+> If you are using an integrated development environment (IDE), please see its documentation on using git, Java, Python, and Apache Maven.
+> You should be able to use features in your IDE instead of running commands in a terminal.
 
 <br/>
 
@@ -77,16 +73,13 @@ All source code for cTAKES versions 5+ is available from the [cTAKES GitHub repo
 ```
 git clone https://github.com/apache/ctakes.git
 ```
-> [!NOTE]
-> If you are using an integrated development environment (IDE), please see its documentation on using git.
 2. Compile the cTAKES code using Apache Maven.  In your cTAKES root directory, run this command:
 ```
 mvn clean compile
 ```
-> [!NOTE]
-> If you are using an integrated development environment (IDE), please see its documentation on using Apache Maven.
 3. [Download](https://sourceforge.net/projects/ctakesresources/files/sno_rx_16ab.zip) the default cTAKES dictionary zip file.
 4. Copy the contents of the zip file to the `resources/org/apache/ctakes/dictionary/lookup/fast` directory.
+
 > [!NOTE]
 > As an alternative to steps 3 and 4, you can use the [UMLS Package Fetcher](cTAKES+UMLS+Package+Fetcher) GUI.
 > Run the class `DictionaryDownloader.java` to launch that tool, or use the `getUmlsDictionary` script if using a full build of cTAKES.
@@ -98,7 +91,7 @@ mvn clean compile
 <br>
 
 > [!IMPORTANT]
-> You cannot run scripts in the `bin/` directory within a development environment.
+> You cannot run scripts in the `bin/` directory within a development environment (the source code).
 > Within a cTAKES development environment you can run Java classes and Maven profiles, but no scripts in the `bin` directory.
 
 > [!TIP]
@@ -108,9 +101,6 @@ mvn clean compile
 ```
 mvn clean compile package
 ```
-> [!NOTE]
-> If you are using an integrated development environment (IDE), please see its documentation on using Apache Maven.
-
 After packaging, there should be tar and zip files for `apache-ctakes-#.#.#-bin` and ` apache-ctakes-#.#.#-src` in your `ctakes-distribution/target/` directory.
 7. Unzip the `apache-ctakes-#.#.#-bin` into a directory *outside* your cTAKES development area.
 
