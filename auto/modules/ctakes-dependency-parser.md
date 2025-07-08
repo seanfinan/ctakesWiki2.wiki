@@ -3,7 +3,7 @@ Dependency parsers provide syntactic information about sentences.
 Unlike deep parsers, they do not explicitly find phrases (e.g., NP or VP); rather, they find the dependencies between words.
 For example, "hormone replacement therapy" would have deep structure:  
 `````(NP (NML (NN hormone) (NN replacement)) (NN therapy))`````  
-but its dependency structure would show that "hormone" depends on "replacement" and "replacement" in turn depends on "therapyl". 
+but its dependency structure would show that "hormone" depends on "replacement" and "replacement" in turn depends on "therapy". 
 Below, the first column of numbers indicates the ID of the word, and the second number indicates what it is dependent on.  
 ```23 hormone hormone NN 24 NMOD 24 replacement replacement NN 25 NMOD 25 therapy therapy NN 22 PMOD```  
 Dependency parsers can be labeled as well, e.g., we could specify that "hormone" is in a noun-modifier (i.e., NMOD) relationship with "therapy" in the example above (the last column).  
