@@ -150,8 +150,8 @@ Annotators are executed in the same order in which the ```addDescription``` comm
 initializes and executes within the pipeline. 
 This may be useful with older annotators that do not themselves have logging.
 However, almost all annotators in cTAKES have their own logging, and even those that do not will be upgraded in future
-versions of cTAKES. The ```addLogged``` command will be usedul only in rare instances.  
-When it is used, its basic syntax maatches that of the ```add``` command.
+versions of cTAKES. The ```addLogged``` command will be useful only in rare instances.  
+When it is used, its basic syntax matches that of the ```add``` command.
 ```
 addLogged MyAnnotatorA
 ```
@@ -164,12 +164,12 @@ Pipeline components can often use values to vary their manner of execution.
 Sometimes specification of these variable values are required, 
 such as the input directory for the default collection reader [File Tree Reader](ctakes-core#File-Tree-Reader). 
 
-Values can be specified in three ways.  The simplest is 
-- [Passing a Value to the Component](#passing-a-value-to-the-component)
+Values can be specified in three ways.  The simplest is by  
+- [Passing a Value to the Component](#passing-a-value-to-the-component)  
 There are also two piper commands that facilitate the setting of variable values:
 - [set](#set)
-- [cli](#cli)
-One more method is by
+- [cli](#cli)  
+One more method to set a value is by
 - [Using Environment Variables](#using-environment-variables)
 
 Once set, variable values will be used by pipeline components. 
