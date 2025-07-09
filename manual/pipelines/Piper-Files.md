@@ -7,23 +7,9 @@ There are four methods available to create custom pipelines.
 1.  [XML Descriptor files](http://uima.apache.org/downloads/releaseDocs/2.2.2-incubating/docs/html/tutorials_and_users_guides/tutorials_and_users_guides.html#ugr.tug.aae.creating_xml_descriptor) are the original method used to create pipelines in [Apache UIMA™](https://uima.apache.org/). Though self-descriptive, they are verbose and error-prone.
 2.  [Apache uimaFIT](https://uima.apache.org/uimafit.html)™ enables creation of pipelines through Java code. This greatly simplifies unit testing and experimentation.
 3.  The [PipelineBuilder](https://github.com/apache/ctakes/blob/main/ctakes-core/src/main/java/org/apache/ctakes/core/pipeline/PipelineBuilder.java) class in [ctakes-core](ctakes-core) is a simplified facade for uimaFIT™ factories and objects.
-4.  Piper files are a modern equivalent of the XML descriptor files. Piper files consist of [basic commands](Piper-Commands) and parameters in an easily readable flat format.
+4.  Piper files are a modern equivalent of the XML descriptor files. 
 
-| Command | Parameter 1 | Parameters 2-n | Description |
-| --- | --- | --- | --- |
-| package | package path |  |Add to known packages. Shortens load and add specifications.|
-| load | Piper file path |  | Load external piper file. |
-| set | name=value | <name=value ...> | Add global parameter values. |
-| cli | name=char | <name=char ...> |Add global parameter values based upon command-line character option values.|
-| reader | CR name | <name=value ...> | Set the collection reader for pipeline input data. |
-| add | AE or CC name | <name=value ...> | Add AE/CC to pipeline. |
-| addDescription | AE or CC name | <value ...> |Add AE/CC to pipeline using its .createAnnotatorDescription method.|
-| addLogged | AE or CC name | <name=value ...> | Add AE/CC to pipeline with Start/Finish logging. |
-| addLast | AE or CC name | <name=value ...> | Add AE/CC to the end of pipeline. Useful if the pipeline is meant to be extended. |
-| writeXmis | output directory |  | Add XMI writer to the pipeline. |
-| // # ! | comment text |  | Line Comment. |
-
-Table 1. Standard Piper commands. A complete and runnable pipeline can be created using only **add** commands.
+Piper files consist of [basic commands](Piper-Commands) and parameters in an easily readable flat format.
 
 Step-by-step guide
 ------------------

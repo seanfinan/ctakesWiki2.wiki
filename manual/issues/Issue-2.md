@@ -1,4 +1,4 @@
-# Timeline issues - running into problems with Artimes.
+# Timeline issues - running into problems with Artemis.
 PbjJmsSender tries to connect to the broker it can't. (broker doesn't generate logs)
 It does generate logs if you start the broker manually from the command line
 
