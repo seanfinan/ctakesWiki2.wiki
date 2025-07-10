@@ -5,6 +5,7 @@ building and refining knowledge of the content within a document.
 cTAKES contains several [pre-built pipelines](Pipeline-List),
 but users can create their own using [components](Pipeline-Components) included with cTAKES or custom components.
 
+### Default Clinical Pipeline
 The Default Clinical Pipeline is a great place for a new user to start.  
 
 The Default Clinical Pipeline produces the most commonly desired output from cTAKES. This includes annotations for

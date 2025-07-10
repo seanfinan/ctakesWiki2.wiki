@@ -39,7 +39,7 @@ java -cp "$CLASS_PATH" -Xms512M -Xmx3g $DICT_DOWNLOADER "$@"
 
 ### runClinicalPipeline.sh
 <details>
-<summary>Runs the default clinical pipeline with provided parameters.  
+<summary>Runs the [default clinical pipeline](Introduction-to-Pipelines#Default-Clinical-Pipeline) with provided parameters.  
 </summary>
 
 Required parameters are:  
@@ -380,7 +380,7 @@ cd %CURRENT_DIR%
 
 ### runClinicalPipeline.bat
 <details>
-<summary>Runs the default clinical pipeline with provided parameters.  
+<summary>Runs the [default clinical pipeline](Introduction-to-Pipelines#Default-Clinical-Pipeline) with provided parameters.  
 </summary>
 
 Required parameters are:  

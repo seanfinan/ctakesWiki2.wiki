@@ -45,7 +45,7 @@ General datatypes and their associated icons in the **Available Pipe Bit** list
 Related articles
 ----------------
 * [Piper Files](Piper+Files)   
-* [Default Clinical Pipeline](Default+Clinical+Pipeline)  
+* [Default Clinical Pipeline](Introduction-to-Pipelines#Default-Clinical-Pipeline)  
 * [Piper File Submitter](Piper-File-Submitter)
 
     

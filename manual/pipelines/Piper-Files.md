@@ -1,4 +1,4 @@
-Create custom pipelines to extract more information than is available through the Default Clinical Pipeline.
+Create custom pipelines to extract more information than is available through the [Default Clinical Pipeline](Introduction-to-Pipelines#Default-Clinical-Pipeline).
 Special Analysis Engines are in various cTAKES modules.
 Analysis Engines can be removed or added to pipelines to obtain desired results.
 
@@ -91,7 +91,7 @@ This wiki contains a list of [standard piper files distributed with cTAKES](Pipe
 
 ![DefaultFastPipeline.piper](https://cwiki.apache.org/confluence/download/attachments/69405901/DefaultFastPipeline.piper.png?version=3&modificationDate=1492195144000&api=v2)
 
-Diagram 1. Piper files used in the cTAKES default Clinical Pipeline. Upper left is [DefaultFastPipeline.piper](ctakes-clinical#Default+Fast+Pipeline)
+Diagram 1. Piper files used in the cTAKES [Default Clinical Pipeline](Introduction-to-Pipelines#Default-Clinical-Pipeline). Upper left is [DefaultFastPipeline.piper](ctakes-clinical#Default+Fast+Pipeline)
 
 | cli    | Equivalent Parameter Name | Description                         |
 |--------|---------------------------|-------------------------------------|

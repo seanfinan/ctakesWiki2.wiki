@@ -1,8 +1,8 @@
 Components build a pipeline.  There are 4 general types of components:
-- Collection Readers
-- Annotators
-- Output Writers
-- Utilities
+- [Collection Readers](Collection-Readers)
+- [Annotation Engines](Annotation-Engines)
+- [Output Writers](Output-Writers)
+- [Utilities](Utilities)
 
 
 ## Creating a Collection Reader
@@ -17,7 +17,7 @@ Components build a pipeline.  There are 4 general types of components:
 
 
 
-## Creating an Ouput Writer
+## Creating an Output Writer
 
 
 
