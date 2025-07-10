@@ -5,7 +5,7 @@ building and refining knowledge of the content within a document.
 cTAKES contains several [pre-built pipelines](Pipeline-List),
 but users can create their own using [components](Pipeline-Components) included with cTAKES or custom components.
 
-### Default Clinical Pipeline
+## Default Clinical Pipeline
 The Default Clinical Pipeline is a great place for a new user to start.  
 
 The Default Clinical Pipeline produces the most commonly desired output from cTAKES. This includes annotations for
@@ -13,8 +13,8 @@ Anatomical sites, Signs/Symptoms, Procedures, Diseases/Disorders and Medications
 For each annotation there are normalized [UMLS CUI](https://www.nlm.nih.gov/research/umls/new_users/online_learning/Meta_005.html)s,
 plus values for negation, uncertainty and subject.
 
-# The CT scan
-### The patient underwent a CT scan in April which did not reveal lesions in his liver.
+**The CT scan**
+> The patient underwent a CT scan in April which did not reveal lesions in his liver.
 ![](images/DefaultClinical1.png)
 
 Figure 1. A sample sentence processed by the Default Clinical Pipeline.  
