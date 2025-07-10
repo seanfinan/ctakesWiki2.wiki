@@ -13,11 +13,12 @@ Anatomical sites, Signs/Symptoms, Procedures, Diseases/Disorders and Medications
 For each annotation there are normalized [UMLS CUI](https://www.nlm.nih.gov/research/umls/new_users/online_learning/Meta_005.html)s,
 plus values for negation, uncertainty and subject.
 
-**The CT scan**
-> The patient underwent a CT scan in April which did not reveal lesions in his liver.
-![](images/DefaultClinical1.png)
+**A sample sentence processed by the Default Clinical Pipeline. **  
 
-Figure 1. A sample sentence processed by the Default Clinical Pipeline.  
+> The patient underwent a CT scan in April which did not reveal lesions in his liver.  
+
+![](images/DefaultClinical1.png)
+ 
   
 
 In cTAKES, pipelines are usually configured using [Piper Files](Piper-Files), 
