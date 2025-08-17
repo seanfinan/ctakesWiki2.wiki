@@ -4,7 +4,7 @@
 ### [Home](Home)
 
 
-### Pipelines
+### Pipeline Basics
 
 - **[Introduction to Pipelines](Introduction-to-Pipelines)**
 - [Included Pipelines](Pipeline-List)

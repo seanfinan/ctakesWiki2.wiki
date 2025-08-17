@@ -10,9 +10,9 @@
 
 ### Running cTAKES
 
-- **[Piper File Submitter](Piper-File-Submitter)**
-- [Shell Scripts](Shell+Scripts)
-- [Code classes](Code-Classes)
+- **[Using a GUI](Piper-File-Submitter)**
+- [Using Shell Scripts](Shell+Scripts)
+- [Using Source Code](Code-Classes)
 
 ### Pipelines
 
