@@ -13,13 +13,13 @@
 
 ### Piper Files
 
-- **[Introduction to Piper Files](Piper-Files)**
+- **[Introduction to Piper Files](Piper-Files)** TODO
 - [Piper Commands](Piper-Commands)
   - [Setting a Collection Reader](Piper-Commands#Setting-a-Collection-Reader)
-  - [Adding Annotators](Piper-Commands#adding-an-annotator)
-  - [Setting Parameters](Piper-Commands#setting-a-parameter-value)
-  - [Loading external Piper Files](Piper-Commands#loading-an-external-piper-file)
-  - [Specifying Folders/Packages](Piper-Commands#specifying-a-directory-or-package)
+  - [Adding an Annotator](Piper-Commands#adding-an-annotator)
+  - [Setting Variable Values](Piper-Commands#setting-a-variable-value)
+  - [Loading external Piper Files](Piper-Commands#loading-an-external-piper-file) TODO
+  - [Specifying Folders/Packages](Piper-Commands#specifying-a-directory-or-package) TODO
 
 
 ### Running Pipelines
