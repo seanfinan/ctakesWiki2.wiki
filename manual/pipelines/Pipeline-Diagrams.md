@@ -13,6 +13,10 @@ See information on adding components to [piper files](Piper-Files) and the list 
 
 
 ```mermaid
+---
+config:
+  theme: forest
+---
 flowchart TB
     NoWriter1@{ shape: lean-r, label: "No Default Writer" }
     NoWriter11@{ shape: lean-r, label: "No Default Writer" }
