@@ -15,7 +15,7 @@ See information on adding components to [piper files](Piper-Files) and the list 
 ```mermaid
 ---
 config:
-  theme: neutral
+  theme: base
 ---
 flowchart TB
     NoWriter1@{ shape: lean-r, label: "No Default Writer" }
