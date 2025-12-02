@@ -37,8 +37,21 @@ allowing what we hoped for above and more.
 <details>
 <summary>Other Configurations</summary>
 
+PBJ development has focused on simple Python pipeline to cTAKES (Java) pipeline integration.
+The most common configuration in the PBJ pipers that come with cTAKES is the first below: Separate before/after cTAKES processes.
+
 ![](images/other_configs.png)
 </details>
+
+### Introduction pipelines can be found in the ctakes-examples module.
+
+An introductory "single-stream" pipeline such as is displayed in the section **How it Works**, is [PbjWordFinderInOne.piper](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/PbjWordFinderInOne.piper),
+which spins up a single cTAKES Java pipeline that tokenizes a document, then sends document information to a Python *sub*-pipeline named
+[word_finder_pipeline](https://github.com/apache/ctakes/blob/main/ctakes-pbj/src/user/resources/org/apache/ctakes/pbj/ctakes_pbj_py/src/ctakes_pbj/examples/word_finder_pipeline.py).
+The Python pipeline will search the document for a preset list of words: 'breast', 'hernia', 'pain', 'migraines', 'allergies', 'thyroidectomy', 'exam'.
+The Python pipeline will send information back to the main cTAKES pipeline, which will write the information in several different file formats.
+
+There is an example of the same thing, but with three separate communicating pipelines, as the **Separate before/after cTAKES processes** in section **Other Configurations**: cTAKES to Python to CTAKES in [PbjWordFinder.piper](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/PbjWordFinder.piper).
 
 > 
 [Annotation Engines](#Annotation-Engines)  
