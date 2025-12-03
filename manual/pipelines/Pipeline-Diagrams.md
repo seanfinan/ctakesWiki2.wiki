@@ -95,9 +95,9 @@ flowchart TB
     class Lister NonDefN;
     Documents -.-> DEFAULT
     Documents -.-> SECTIONED
-    RelationsQ{Relations?}
-    TemporalQ{Temporal?}
-    CorefQ{Coreferences?}
+    RelationsQ{Find Relations?}
+    TemporalQ{Find Temporal?}
+    CorefQ{Find Coreferences?}
     Stop@{ shape: dbl-circ, label: "Stop" }
     SubjectTK ---> RelationsQ
     SubjectTK2 ---> RelationsQ
