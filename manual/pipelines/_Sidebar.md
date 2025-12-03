@@ -13,20 +13,23 @@
 
 ### Piper Files
 
-- **[Introduction to Piper Files](Piper-Files)** TODO
+- **[Introduction to Piper Files](Piper-Files)**
 - [Piper Commands](Piper-Commands)
   - [Setting a Collection Reader](Piper-Commands#Setting-a-Collection-Reader)
   - [Adding an Annotator](Piper-Commands#adding-an-annotator)
   - [Setting Variable Values](Piper-Commands#setting-a-variable-value)
-  - [Loading external Piper Files](Piper-Commands#loading-an-external-piper-file) TODO
-  - [Specifying Folders/Packages](Piper-Commands#specifying-a-directory-or-package) TODO
+  - [Loading external Piper Files](Piper-Commands#loading-an-external-piper-file)
+  - [Specifying Folders/Packages](Piper-Commands#specifying-a-directory-or-package)
+  - [Using Variable Value Substitution](Piper-Commands#Using-Variable-Value-Substitution)
 
 
 ### Running Pipelines
 
 - [Running a Pipeline](Running-a-Pipeline)
-- **[Piper File Submitter GUI](Piper-File-Submitter)**
-- [Piper File Run Scripts](Shell-Scripts)
+  - [Piper File Submitter GUI](Piper-File-Submitter)
+  - [Piper File Run Scripts](Shell-Scripts)
+  - [PiperFileRunner Java Class]()
+  - [PipelineBuilder Java Class]()
 
 
 ### Pipeline Components

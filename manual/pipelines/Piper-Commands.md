@@ -228,7 +228,7 @@ For instance, to add an annotator *MyAnnotatorA* with an array value for variabl
 ```
 add MyAnnotatorA Z=array,of,values
 ```
-Note: do not use space characters before or after commas in an array. 
+**Note:** do not use space characters before or after commas in an array. 
 Text within an array that contains a space should be enclosed in double-quotes.  For instance:
 ```
 add MyAnnotatorA Z=array,of,"multiple values"
@@ -402,8 +402,8 @@ add MyAnnotatorC
 In the second example, cTAKES has been informed that things might be located in *myCustomLocation.forThings*, 
 so it will search there if it cannot find them elsewhere. 
 The ```package``` command also works for directories and facilitates specification of things like piper files. 
-You can have multiple package specifications, they will all be searched.
-Note: behavior may be unpredictable if two resources with the same name are located in two different locations specified by ```package```. 
+You can have multiple package specifications, they will all be searched.  
+**Note:** Behavior may be unpredictable if two resources with the same name are located in two different locations specified by ```package```. 
 
 ---
 ## Using Variable Value Substitution

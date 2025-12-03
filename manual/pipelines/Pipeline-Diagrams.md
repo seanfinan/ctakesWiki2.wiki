@@ -8,9 +8,10 @@ An exact [list of pipelines](Pipeline-List) and their corresponding [piper files
 **Note:** None of the included pipelines write output. 
 Add one or more [Output Writers](Output+Writers) to [your own extended pipeline](Writing-Your-Piper-File) in order to see or store results.  
 
-See information on adding components to [piper files](Piper-Files) and the list of available [output writers](Output+Writers) for more information.  
+See information on adding components to [piper files](Piper-Files) 
+using [Piper Commands](Piper-Commands) and the list of available [output writers](Output+Writers) for more information.  
 
-
+**Note:** This 
 
 ```mermaid
 ---
