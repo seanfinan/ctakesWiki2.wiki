@@ -11,10 +11,13 @@ Add one or more [Output Writers](Output+Writers) to [your own extended pipeline]
 See information on adding components to [piper files](Piper-Files) 
 using [Piper Commands](Piper-Commands) and the list of available [output writers](Output+Writers) for more information.  
 
-**Note:** This 
+**Note:** This diagram may not display well in some browsers or display themes.
 
 ```mermaid
-
+---
+config:
+  theme: neutral
+---
 flowchart TB
     NoWriter1@{ shape: lean-r, label: "No Default Writer" }
     NoWriter11@{ shape: lean-r, label: "No Default Writer" }
