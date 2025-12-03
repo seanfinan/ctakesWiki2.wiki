@@ -14,10 +14,7 @@ using [Piper Commands](Piper-Commands) and the list of available [output writers
 **Note:** This 
 
 ```mermaid
----
-config:
-  theme: neutral
----
+
 flowchart TB
     NoWriter1@{ shape: lean-r, label: "No Default Writer" }
     NoWriter11@{ shape: lean-r, label: "No Default Writer" }
