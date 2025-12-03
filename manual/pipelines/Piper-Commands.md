@@ -10,7 +10,8 @@ divided into five major functions:
   - [Passing a Value to a Component](#passing-a-value-to-the-component)
   - [Setting a Value for all Components](#set)
   - [Allowing Command Line Specification](#cli)
-  - [Using Environment Variables](#Using-Environment-Variables)
+  - [Using an Environment Variable](#Using-an-Environment-Variable)
+- [Using Variable Value Substitution](#Using-Variable-Value-Substitution)
 - [Loading an external Piper File](#loading-an-external-piper-file)
 - [Specifying a Directory or Package](#specifying-a-directory-or-package)
 
@@ -37,15 +38,42 @@ You can find examples of all the above commands in the [piper files included wit
 ----
 ## Setting a Collection Reader
 
-A [Collection Reader](Collection+Readers) is the first component in a [Pipeline](Introduction-to-Pipelines) 
-that reads documents for the rest of the pipeline to process.  A reader can read documents from files on disk,
+A [Collection Reader](Collection+Readers) is the first component in a [Pipeline](Introduction-to-Pipelines). 
+It reads documents for the rest of the pipeline to process.  A reader can read documents from files on disk,
 cells in a database, lines in a file, content on the internet, text typed at a prompt, and so forth.  
 
 The default reader in cTAKES is the [File Tree Reader](ctakes-core#File-Tree-Reader), 
 which reads document texts from plaintext files in a directory tree.
-Document files can be organized in directories by Patient or have all files in a single directory.  
+Document files can be organized in directories by Patient or have all files in a single directory. 
+For instance, either of the two following directory structures will work for the [File Tree Reader](ctakes-core#File-Tree-Reader):
+```
+  myCorpusDirectory/
+      patient_1/
+          Doc_A.txt
+          Doc_B.txt
+          Doc_C.txt
+      patient_2/
+          Doc_ABC.txt
+          Doc_XYZ.txt
+```
+```
+  myCorpusDirectory/
+      Doc_A.txt
+      Doc_B.txt
+      Doc_C.txt
+      Doc_ABC.txt
+      Doc_XYZ.txt
+```
+For each of the cases above, you would set your input directory to *myCorpusDirectory*. 
+You can do this using ```InputDirectory``` or ```-i```. 
+See [Setting a Variable Value](#setting-a-variable-value) below. 
+In the first directory example, cTAKES will take advantage of the subdirectories (*patient_1*, *patient_2*), 
+and during processing it will assign documents to the appropriate patient ID. 
+This can be very useful, as some [Annotation Engine](Annotation+Engines), including output writers, 
+can take advantage of the Patient ID. Without the subdirectories, all documents will belong to a *DefaultPatient*.
 
-To set a collection reader for the pipeline, use the piper command: ```reader```.  
+To use a collection reader for the pipeline other than the [File Tree Reader](ctakes-core#File-Tree-Reader),
+use the piper command: ```reader```, followed by the name of the collection reader.  
 For instance, to use a reader named *MyDocumentReader*, add this line to your piper file:  
 ```
 reader MyDocumentReader
@@ -170,11 +198,11 @@ There are also two piper commands that facilitate the setting of variable values
 - [set](#set)
 - [cli](#cli)  
 One more method to set a value is by
-- [Using Environment Variables](#using-environment-variables)
+- [Using an Environment Variable](#using-an-environment-variable)
 
 Once set, variable values will be used by pipeline components. 
-In addition to variable values being used by components, 
-[variables can be used](#variable-use-in-piper-commands) within piper commands.
+In addition to variable values being passed explicitly to components, 
+[variable value substitution](#Using-Variable-Value-Substitution) can be used within piper commands.
 
 
 ### Passing a Value to the Component
@@ -309,7 +337,7 @@ There are two requirements that must be met for this to work.
 For instance, to simply set the component parameter *myParameter* on the command line with *myParameter*, 
 use this line in the piper file:
 ```
-cli myParameter=myParameter
+cli myLongParameter=myParameter
 ```
 and this on the command line:
 ```shell
@@ -317,36 +345,105 @@ RunPiperFile -p MyPiper ++myParameter some_text
 ```
 
 
-### Using Environment Variables
+### Using an Environment Variable
 
 Any system environment variable with the same name as a component's variable will be used, 
 unless it is overridden by a value specified with ```add```, ```set```, or  ```cli```.
-For instance, if you have a system environment variable named *myParameter*, cTAKES will use its value as it would any value specified in a piper file.
+For instance, if you have a system environment variable named *myParameter*, 
+cTAKES will use its value as it would any value specified in a piper file.
 
+---
+## Using Variable Value Substitution
 
-### Variable Use in Piper Commands
+Many variables are automatically used by [Collection Reader](Collection+Readers) and [Annotation Engine](Annotation+Engines) components, 
+such as ```InputDirectory``` with the [File Tree Reader](ctakes-core#File-Tree-Reader). 
+You can also use a variable anywhere (after it is set) within the piper file. 
+It is quite simple to do this, just use the name of the variable preceded by a dollar sign (**$**). 
+For instance, you can use [set](#set) or [cli](#cli) to set the value of a variable with the name *usefulDirectory*, 
+and reuse it in your piper file by [passing a value to the component](#passing-a-value-to-the-component):
+```
+reader MyDocumentReader InputDirectory=$usefulDirectory
+add MyAnnotatorA Y=$usefulDirectory
+```
+You can have characters before or after the variable, for instance:
+```
+reader MyDocumentReader InputDirectory=$usefulDirectory/myCorpusDirectory
+add MyAnnotatorA Y=$usefulDirectory/myModelDirectory
+add MyAnnotatorB Z=almost_named_like_$usefulDirectory
+```
+If you have a variable name with the beginning of another variable name, such as *usefulDirectory* and *usefulDirectory_B*, 
+the best fit will be used.  For instance, in the following code, ```MyAnnotatorA``` will be passed the value of *usefulDirectory_B*, 
+not the value of *usefulDirectory* followed by "_B".
+```
+reader MyDocumentReader InputDirectory=$usefulDirectory
+add MyAnnotatorA Y=$usefulDirectory_B
+```
+Variable value substitution can be very powerful when combined with the [cli](#cli) command or [system environment variables](#Using-an-Environment-Variable). 
+Another use is passing variable values to processes started externally. 
+A good example of variable use is in the [ctakes-examples](ctakes-examples) [PbjWordFinder.piper](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/PbjWordFinder.piper#L36):
+```
+// Start another instance of cTAKES, running the pipeline in PbjThirdStep.piper
+// $OutputDirectory will substitute the value of this cTAKES pipeline's value for OutputDirectory.
+// $ArtemisBroker will substitute the value of this cTAKES pipeline's value for ArtemisBroker.
 
+add CtakesRunner Pipeline="-p PbjThirdStep -o $OutputDirectory -a $ArtemisBroker"
+```
 
-TODO - improve the following about the $NAME capabilities.
-In addition to setting a value,
-you can [use the value](#using-variables-values) in piper commands that appear later in the pipeline.
-
-An advanced feature of the piper file is its ability to insert variable values in commands.
-
-
-
-A good example of variable use is in the [Pbj Starter](ctakes-pbj#Pbj-Starter).
-
-
-
-
-
+---
 ## Loading an external Piper File
 
+cTAKES has many pipelines, such as the [Default Clinical Pipeline](Introduction-to-Pipelines#Default-Clinical-Pipeline), 
+that are actually comprised of smaller pipelines all working in order. 
+This is achieved using the ```load``` command, followed by the name of a piper file.
+For example, from part of the [DefaultFastPipeline](https://github.com/apache/ctakes/blob/main/ctakes-clinical-pipeline/src/user/resources/org/apache/ctakes/clinical/pipeline/DefaultFastPipeline.piper) 
+piper file:
+```
+// Add Chunkers
+load ChunkerSubPipe
 
+// Default fast dictionary lookup
+load DictionarySubPipe
 
+// Add Cleartk Entity Attribute annotators
+load AttributeCleartkSubPipe
+```
+You can see that three other piper files are loaded:
+* [ChunkerSubPipe](https://github.com/apache/ctakes/blob/main/ctakes-chunker/src/user/resources/org/apache/ctakes/chunker/pipeline/ChunkerSubPipe.piper) 
+* [DictionarySubPipe](https://github.com/apache/ctakes/blob/main/ctakes-dictionary-lookup-fast/src/user/resources/org/apache/ctakes/dictionary/lookup/fast/pipeline/DictionarySubPipe.piper)
+* [AttributeCleartkSubPipe](https://github.com/apache/ctakes/blob/main/ctakes-assertion/src/user/resources/org/apache/ctakes/assertion/pipeline/AttributeCleartkSubPipe.piper)
+Piper files are executed in the order that they are added to the pipeline with the ```load``` command.
 
+---
 ## Specifying a Directory or Package
+
+To find external resources like and [Annotation Engine](Annotation+Engines), piper file or resource file, 
+you may need to specify a Java package or directory in which the resource resides. 
+This can be done directly with the value, such as with the location of **FinishedLogger** in the [DefaultFastPipeline](https://github.com/apache/ctakes/blob/main/ctakes-clinical-pipeline/src/user/resources/org/apache/ctakes/clinical/pipeline/DefaultFastPipeline.piper):
+```
+// Log run time stats and completion
+addLast util.log.FinishedLogger
+```
+In this case, cTAKES does not automatically know where to find **FinishedLogger**, but we tell it to look in **util.log**. 
+If we would like to use many [Annotation Engines](Annotation+Engines) in **util.log**, 
+then we can specify it as a known location for cTAKES to search. This is done with the ```package``` command.
+For instance, you can use the ```package``` command to substitute the former for the latter:
+```
+add myCustomLocation.forThings.MyAnnotatorA
+add myCustomLocation.forThings.MyAnnotatorB
+add myCustomLocation.forThings.MyAnnotatorC
+```
+```
+package myCustomLocation.forThings
+add MyAnnotatorA
+add MyAnnotatorB
+add MyAnnotatorC
+```
+In the second example, cTAKES has been informed that things might be located in *myCustomLocation.forThings*, 
+so it will search there if it cannot find them elsewhere. 
+The ```package``` command also works for directories and facilitates specification of things like piper files. 
+You can have multiple package specifications, they will all be searched.
+Note: behavior may be unpredictable if two resources with the same name are located in two different locations specified by ```package```. 
+
 
 
 
