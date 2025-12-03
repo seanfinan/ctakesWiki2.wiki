@@ -1,5 +1,5 @@
-There are only [ten main commands](#table-of-piper-commands) that can be used in piper files, 
-divided into five major functions: 
+There are only [nine main commands](#table-of-piper-commands) that can be used in piper files, 
+divided into five major functions, plus variable use. 
 - [Setting a Collection Reader](#setting-a-collection-reader)
 - [Adding an Annotator](#adding-an-annotator)
   - [Add to the Pipeline](#add)
@@ -11,11 +11,9 @@ divided into five major functions:
   - [Setting a Value for all Components](#set)
   - [Allowing Command Line Specification](#cli)
   - [Using an Environment Variable](#Using-an-Environment-Variable)
-- [Using Variable Value Substitution](#Using-Variable-Value-Substitution)
 - [Loading an external Piper File](#loading-an-external-piper-file)
 - [Specifying a Directory or Package](#specifying-a-directory-or-package)
-
-
+- [Using Variable Value Substitution](#Using-Variable-Value-Substitution)
 
 
 ## Table of Piper Commands
@@ -353,43 +351,6 @@ For instance, if you have a system environment variable named *myParameter*,
 cTAKES will use its value as it would any value specified in a piper file.
 
 ---
-## Using Variable Value Substitution
-
-Many variables are automatically used by [Collection Reader](Collection+Readers) and [Annotation Engine](Annotation+Engines) components, 
-such as ```InputDirectory``` with the [File Tree Reader](ctakes-core#File-Tree-Reader). 
-You can also use a variable anywhere (after it is set) within the piper file. 
-It is quite simple to do this, just use the name of the variable preceded by a dollar sign (**$**). 
-For instance, you can use [set](#set) or [cli](#cli) to set the value of a variable with the name *usefulDirectory*, 
-and reuse it in your piper file by [passing a value to the component](#passing-a-value-to-the-component):
-```
-reader MyDocumentReader InputDirectory=$usefulDirectory
-add MyAnnotatorA Y=$usefulDirectory
-```
-You can have characters before or after the variable, for instance:
-```
-reader MyDocumentReader InputDirectory=$usefulDirectory/myCorpusDirectory
-add MyAnnotatorA Y=$usefulDirectory/myModelDirectory
-add MyAnnotatorB Z=almost_named_like_$usefulDirectory
-```
-If you have a variable name with the beginning of another variable name, such as *usefulDirectory* and *usefulDirectory_B*, 
-the best fit will be used.  For instance, in the following code, ```MyAnnotatorA``` will be passed the value of *usefulDirectory_B*, 
-not the value of *usefulDirectory* followed by "_B".
-```
-reader MyDocumentReader InputDirectory=$usefulDirectory
-add MyAnnotatorA Y=$usefulDirectory_B
-```
-Variable value substitution can be very powerful when combined with the [cli](#cli) command or [system environment variables](#Using-an-Environment-Variable). 
-Another use is passing variable values to processes started externally. 
-A good example of variable use is in the [ctakes-examples](ctakes-examples) [PbjWordFinder.piper](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/PbjWordFinder.piper#L36):
-```
-// Start another instance of cTAKES, running the pipeline in PbjThirdStep.piper
-// $OutputDirectory will substitute the value of this cTAKES pipeline's value for OutputDirectory.
-// $ArtemisBroker will substitute the value of this cTAKES pipeline's value for ArtemisBroker.
-
-add CtakesRunner Pipeline="-p PbjThirdStep -o $OutputDirectory -a $ArtemisBroker"
-```
-
----
 ## Loading an external Piper File
 
 cTAKES has many pipelines, such as the [Default Clinical Pipeline](Introduction-to-Pipelines#Default-Clinical-Pipeline), 
@@ -444,6 +405,42 @@ The ```package``` command also works for directories and facilitates specificati
 You can have multiple package specifications, they will all be searched.
 Note: behavior may be unpredictable if two resources with the same name are located in two different locations specified by ```package```. 
 
+---
+## Using Variable Value Substitution
+
+Many variables are automatically used by [Collection Reader](Collection+Readers) and [Annotation Engine](Annotation+Engines) components,
+such as ```InputDirectory``` with the [File Tree Reader](ctakes-core#File-Tree-Reader).
+You can also use a variable anywhere (after it is set) within the piper file.
+It is quite simple to do this, just use the name of the variable preceded by a dollar sign (**$**).
+For instance, you can use [set](#set) or [cli](#cli) to set the value of a variable with the name *usefulDirectory*,
+and reuse it in your piper file by [passing a value to the component](#passing-a-value-to-the-component):
+```
+reader MyDocumentReader InputDirectory=$usefulDirectory
+add MyAnnotatorA Y=$usefulDirectory
+```
+You can have characters before or after the variable, for instance:
+```
+reader MyDocumentReader InputDirectory=$usefulDirectory/myCorpusDirectory
+add MyAnnotatorA Y=$usefulDirectory/myModelDirectory
+add MyAnnotatorB Z=almost_named_like_$usefulDirectory
+```
+If you have a variable name with the beginning of another variable name, such as *usefulDirectory* and *usefulDirectory_B*,
+the best fit will be used.  For instance, in the following code, ```MyAnnotatorA``` will be passed the value of *usefulDirectory_B*,
+not the value of *usefulDirectory* followed by "_B".
+```
+reader MyDocumentReader InputDirectory=$usefulDirectory
+add MyAnnotatorA Y=$usefulDirectory_B
+```
+Variable value substitution can be very powerful when combined with the [cli](#cli) command or [system environment variables](#Using-an-Environment-Variable).
+Another use is passing variable values to processes started externally.
+A good example of variable use is in the [ctakes-examples](ctakes-examples) [PbjWordFinder.piper](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/pipeline/PbjWordFinder.piper#L36):
+```
+// Start another instance of cTAKES, running the pipeline in PbjThirdStep.piper
+// $OutputDirectory will substitute the value of this cTAKES pipeline's value for OutputDirectory.
+// $ArtemisBroker will substitute the value of this cTAKES pipeline's value for ArtemisBroker.
+
+add CtakesRunner Pipeline="-p PbjThirdStep -o $OutputDirectory -a $ArtemisBroker"
+```
 
 
 
