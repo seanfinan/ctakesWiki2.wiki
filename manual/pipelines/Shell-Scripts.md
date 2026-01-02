@@ -1,9 +1,9 @@
-> [!NOTE]
-> Shell scripts are included in the `bin/` directory of a **cTAKES installation**  
-> These scripts can **ONLY** be run in a cTAKES installation  
-> They **cannot** be used within a source code project
+> [!IMPORTANT]
+> Shell scripts are included in the `bin/` directory of a **cTAKES installation**.  
+> These scripts can **ONLY** be run in a cTAKES installation.  
+> They **cannot** be used within a source code project.
 
-[Linux / Mac shell scripts](#Linux-Mac-shell-scripts)  
+### [Linux / Mac shell scripts](#Linux-Mac-shell-scripts)  
 - [Download the cTAKES NER Dictionary](#getumlsdictionarysh)
 - **[Run the Default Clinical Pipeline](#runclinicalpipelinesh)**
 - **[Run a Pipeline](#runpiperfilesh)**
@@ -11,17 +11,23 @@
 - [Create a Custom NER Dictionary](#rundictionarycreatorsh)
 - [Create a Pipeline *(experimental)*](#runpipercreatorsh)
 
-[Windows batch shell scripts](#Windows-batch-shell-scripts)  
+### [Windows batch shell scripts](#Windows-batch-shell-scripts)  
+- [Download the cTAKES NER Dictionary](#getumlsdictionarybat)
+- **[Run the Default Clinical Pipeline](#runclinicalpipelinebat)**
+- **[Run a Pipeline](#runpiperfilebat)**
+- **[Start a Pipeline Runner GUI](#runpiperguibat)**
+- [Create a Custom NER Dictionary](#rundictionarycreatorbat)
+- [Create a Pipeline *(experimental)*](#runpipercreatorbat)
 
 ---
 ## Linux Mac shell scripts
 
 ### getUmlsDictionary.sh
 <details>
-<summary>Starts a [GUI](cTAKES-UMLS-Package-Fetcher) to fetch the cTAKES umls (snomed, rxnorm) dictionary.  
+<summary>Starts a GUI to fetch the cTAKES umls (snomed, rxnorm) dictionary.  
 </summary>
 A binary build of cTAKES does not include the cTAKES default dictionary lookup (NER) database. 
-This script will start a simple GUI that allows one-click download and installation of the dictionary database.  
+This script will start a simple [GUI](cTAKES-UMLS-Package-Fetcher) that allows one-click download and installation of the dictionary database.  
 
 ``` sh
 #!/bin/sh
@@ -41,8 +47,10 @@ java -cp "$CLASS_PATH" -Xms512M -Xmx3g $DICT_DOWNLOADER "$@"
 
 ### runClinicalPipeline.sh
 <details>
-<summary>Runs the [default clinical pipeline](Introduction-to-Pipelines#Default-Clinical-Pipeline) with provided parameters.  
+<summary>Runs the default clinical pipeline with provided parameters.  
 </summary>
+This script runs the [default clinical pipeline](Introduction-to-Pipelines#Default-Clinical-Pipeline) only.  
+To run any other pipeline, use the runPiperFile script.  
 
 Required parameters are:  
 -i , --inputDir {inputDirectory}  
@@ -82,8 +90,10 @@ java -cp "$CLASS_PATH" -Xms512M -Xmx3g $PIPE_RUNNER -p $FAST_PIPER "$@"
 
 ### runPiperFile.sh
 <details>
-<summary>Runs the pipeline in the [piper file](Piper-Files) specified by -p {piperfile} with provided parameters.  
+<summary>Runs the pipeline in the piper file specified by -p {piperfile} with provided parameters.  
 </summary>
+This script runs any pipeline defined in a [piper file](Piper-Files).
+To run the [default clinical pipeline](Introduction-to-Pipelines#Default-Clinical-Pipeline), use the runClinicalPipeline script.  
 
 Standard parameters are:  
 -i , --inputDir {inputDirectory}  
@@ -135,8 +145,9 @@ java -cp "$CLASS_PATH" -Xms512M -Xmx3g $PIPE_RUNNER "$@"
 
 ### runPiperGUI.sh
 <details>
-<summary>Starts the [Piper File Submitter GUI](Piper-File-Submitter) that can run a pipeline.  
+<summary>Starts the Piper File Submitter GUI that can run a pipeline.  
 </summary>
+See: [Piper File Submitter GUI](Piper-File-Submitter).  
 
 ``` sh
 #!/bin/sh
@@ -156,10 +167,10 @@ java -cp "$CLASS_PATH" -Xms512M -Xmx3g $PIPE_RUNNER_GUI "$@"
 
 ### runDictionaryCreator.sh
 <details>
-<summary>Starts a [GUI](Dictionary-Creator) that can facilitate creation of a dictionary.  
+<summary>Starts a GUI that can facilitate creation of a dictionary.  
 </summary>
 
-The created dictionary contains SQL that can be used by the  
+The dictionary created by the [Dictionary Creator GUI](Dictionary-Creator) contains SQL that can be used by the  
 [ctakes-dictionary-lookup-fast](ctakes-dictionary-lookup-fast) module.
 
 ``` sh
@@ -183,11 +194,11 @@ java -cp "$CLASS_PATH" -Xms512M -Xmx3g org.apache.ctakes.gui.dictionary.Dictiona
 
 ### runPiperCreator.sh
 <details>
-<summary>Starts a [GUI](Simple-Pipeline-Fabricator) that can facilitate creation of a pipeline.  
+<summary>Starts a GUI that can facilitate creation of a pipeline.  
 </summary>
 
 > [!NOTE]
-> This GUI is experimental.  It is fully functional but has known bugs.
+> The [Simple Pipeline Fabricator](Simple-Pipeline-Fabricator) GUI is experimental.  It is fully functional but has known bugs.
 
 ``` sh
 #!/bin/sh
@@ -225,7 +236,6 @@ java -cp "$CLASS_PATH" $ALL_IMPL -Xms512M -Xmx3g org.apache.ctakes.gui.pipeline.
 ``` sh
 #!/bin/sh
 
-
 #   Starts a GUI that can run a pipeline.
 #   Deprecated: Identical to the runPiperGUI script.
 # Requires Java 17
@@ -238,7 +248,6 @@ cd $CTAKES_HOME
 java -cp "$CLASS_PATH" -Xms512M -Xmx3g $PIPE_RUNNER_GUI "$@"
 ```
 </details>
-
 
 
 ### setenv.sh
@@ -309,10 +318,10 @@ java -cp "${CLASSPATH}" -XX:MaxPermSize=128m -Xmx512m org.eclipse.jetty.runner.R
 
 ### getUmlsDictionary.bat
 <details>
-<summary>Starts a [GUI](cTAKES-UMLS-Package-Fetcher) to fetch the cTAKES umls (snomed, rxnorm) dictionary.  
+<summary>Starts a GUI to fetch the cTAKES umls (snomed, rxnorm) dictionary.  
 </summary>
 A binary build of cTAKES does not include the cTAKES default dictionary lookup (NER) database. 
-This script will start a simple GUI that allows one-click download and installation of the dictionary database.  
+This script will start a simple [GUI](cTAKES-UMLS-Package-Fetcher) that allows one-click download and installation of the dictionary database.  
 
 ``` bat
 @ECHO OFF
@@ -336,8 +345,10 @@ cd %CURRENT_DIR%
 
 ### runClinicalPipeline.bat
 <details>
-<summary>Runs the [default clinical pipeline](Introduction-to-Pipelines#Default-Clinical-Pipeline) with provided parameters.  
+<summary>Runs the default clinical pipeline with provided parameters.  
 </summary>
+This script runs the [default clinical pipeline](Introduction-to-Pipelines#Default-Clinical-Pipeline) only.  
+To run any other pipeline, use the runPiperFile script.  
 
 Required parameters are:  
 -i , --inputDir {inputDirectory}  
@@ -381,8 +392,10 @@ cd %CURRENT_DIR%
 
 ### runPiperFile.bat
 <details>
-<summary>Runs the pipeline in the [piper file](Piper-Files) specified by -p {piperfile} with provided parameters.  
+<summary>Runs the pipeline in the piper file specified by -p {piperfile} with provided parameters.  
 </summary>
+This script runs any pipeline defined in a [piper file](Piper-Files).
+To run the [default clinical pipeline](Introduction-to-Pipelines#Default-Clinical-Pipeline), use the runClinicalPipeline script.  
 
 Standard parameters are:  
 -i , --inputDir {inputDirectory}  
@@ -438,8 +451,9 @@ cd %CURRENT_DIR%
 
 ### runPiperGUI.bat
 <details>
-<summary>Starts the [Piper File Submitter GUI](Piper-File-Submitter) that can run a pipeline.  
+<summary>Starts the Piper File Submitter GUI that can run a pipeline.  
 </summary>
+See: [Piper File Submitter GUI](Piper-File-Submitter).  
 
 ``` bat
 @ECHO OFF
@@ -463,10 +477,10 @@ cd %CURRENT_DIR%
 
 ### runDictionaryCreator.bat
 <details>
-<summary>Starts a [GUI](Dictionary-Creator) that can facilitate creation of a dictionary.  
+<summary>Starts a GUI that can facilitate creation of a dictionary.  
 </summary>
 
-The created dictionary contains SQL that can be used by the  
+The dictionary created by the [Dictionary Creator GUI](Dictionary-Creator) contains SQL that can be used by the  
 [ctakes-dictionary-lookup-fast](ctakes-dictionary-lookup-fast) module.
 
 ``` bat
@@ -490,8 +504,11 @@ cd %CURRENT_DIR%
 
 ### runPiperCreator.bat
 <details>
-<summary>Starts a [GUI](Simple-Pipeline-Fabricator) that can facilitate creation of a pipeline.  
+<summary>Starts a GUI that can facilitate creation of a pipeline.  
 </summary>
+
+> [!NOTE]
+> The [Simple Pipeline Fabricator](Simple-Pipeline-Fabricator) GUI is experimental.  It is fully functional but has known bugs.
 
 > [!NOTE]
 > This GUI is experimental.  It is fully functional but has known bugs.
