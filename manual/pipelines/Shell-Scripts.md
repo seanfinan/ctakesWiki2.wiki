@@ -59,7 +59,7 @@ cd %CURRENT_DIR%
 ```
 </details>
 
-
+<br>
 
 ### Run the Default Clinical Pipeline
 This script runs the [default clinical pipeline](Introduction-to-Pipelines#Default-Clinical-Pipeline) only.  
@@ -135,7 +135,7 @@ cd %CURRENT_DIR%
 ```
 </details>
 
-
+<br>
 
 ### Run any Pipeline
 Runs any pipeline defined in a [piper file](Piper-Files), specified by -p {piperfile} with provided parameters.
@@ -226,7 +226,7 @@ cd %CURRENT_DIR%
 ```
 </details>
 
-
+<br>
 
 ### Start a Pipeline Runner GUI
 
@@ -272,7 +272,7 @@ cd %CURRENT_DIR%
 ```
 </details>
 
-
+<br>
 
 ### Create a Custom NER Dictionary
 Starts the [Dictionary Creator GUI](Dictionary-Creator), which can facilitate creation of a dictionary.  
@@ -321,7 +321,7 @@ cd %CURRENT_DIR%
 ```
 </details>
 
-
+<br>
 
 ### Create a Custom Pipeline
 Starts the [Simple Pipeline Fabricator GUI](Simple-Pipeline-Fabricator), which can facilitate creation of a pipeline.
@@ -373,7 +373,7 @@ cd %CURRENT_DIR%
 ```
 </details>
 
-
+<br>
 
 ### Configure the cTAKES Environment
 Sets up the standard environment for cTAKES.  This script is called by scripts described above.
