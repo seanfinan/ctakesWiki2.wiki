@@ -8,20 +8,19 @@
 - [Planned for v7](Planned-for-7.0)
 - [Videos](Videos)
 
-### Running cTAKES
-
-- **[Using a GUI](Piper-File-Submitter)**
-- [Using Shell Scripts](Shell+Scripts)
-- [Using Source Code](Code-Classes) TODO
-
 ### Pipelines
 
-- **[Pipeline Introduction](Introduction-to-Pipelines)**
+- **[Pipeline Basics](Introduction-to-Pipelines)**
 - [Piper Files](Piper-Files)
 - [Running Pipelines](Running-a-Pipeline)
 - [Pipeline Components](Pipeline-Components)
 - [Creating Pipelines](Custom-Pipelines)
 
+### Running cTAKES
+
+- **[Using a GUI](Piper-File-Submitter)**
+- [Using Shell Scripts](Shell+Scripts)
+- [Using Source Code](Code-Classes) TODO
 
 ### GUI Tools
 

@@ -23,9 +23,10 @@
 ## Linux Mac shell scripts
 
 ### getUmlsDictionary.sh
-<details>
+<details name="linux">
 <summary>Starts a GUI to fetch the cTAKES umls (snomed, rxnorm) dictionary.  
 </summary>
+
 A binary build of cTAKES does not include the cTAKES default dictionary lookup (NER) database. 
 This script will start a simple [GUI](cTAKES-UMLS-Package-Fetcher) that allows one-click download and installation of the dictionary database.  
 
@@ -46,9 +47,10 @@ java -cp "$CLASS_PATH" -Xms512M -Xmx3g $DICT_DOWNLOADER "$@"
 
 
 ### runClinicalPipeline.sh
-<details>
+<details name="linux">
 <summary>Runs the default clinical pipeline with provided parameters.  
 </summary>
+
 This script runs the [default clinical pipeline](Introduction-to-Pipelines#Default-Clinical-Pipeline) only.  
 To run any other pipeline, use the runPiperFile script.  
 
@@ -89,9 +91,10 @@ java -cp "$CLASS_PATH" -Xms512M -Xmx3g $PIPE_RUNNER -p $FAST_PIPER "$@"
 
 
 ### runPiperFile.sh
-<details>
+<details name="linux">
 <summary>Runs the pipeline in the piper file specified by -p {piperfile} with provided parameters.  
 </summary>
+
 This script runs any pipeline defined in a [piper file](Piper-Files).
 To run the [default clinical pipeline](Introduction-to-Pipelines#Default-Clinical-Pipeline), use the runClinicalPipeline script.  
 
@@ -144,9 +147,10 @@ java -cp "$CLASS_PATH" -Xms512M -Xmx3g $PIPE_RUNNER "$@"
 
 
 ### runPiperGUI.sh
-<details>
+<details name="linux">
 <summary>Starts the Piper File Submitter GUI that can run a pipeline.  
 </summary>
+
 See: [Piper File Submitter GUI](Piper-File-Submitter).  
 
 ``` sh
@@ -166,7 +170,7 @@ java -cp "$CLASS_PATH" -Xms512M -Xmx3g $PIPE_RUNNER_GUI "$@"
 
 
 ### runDictionaryCreator.sh
-<details>
+<details name="linux">
 <summary>Starts a GUI that can facilitate creation of a dictionary.  
 </summary>
 
@@ -193,7 +197,7 @@ java -cp "$CLASS_PATH" -Xms512M -Xmx3g org.apache.ctakes.gui.dictionary.Dictiona
 
 
 ### runPiperCreator.sh
-<details>
+<details name="linux">
 <summary>Starts a GUI that can facilitate creation of a pipeline.  
 </summary>
 
@@ -226,7 +230,7 @@ java -cp "$CLASS_PATH" $ALL_IMPL -Xms512M -Xmx3g org.apache.ctakes.gui.pipeline.
 
 
 ### runPiperSubmitter.sh
-<details>
+<details name="linux">
 <summary>Starts a GUI that can run a pipeline.  
 </summary>
 
@@ -251,7 +255,7 @@ java -cp "$CLASS_PATH" -Xms512M -Xmx3g $PIPE_RUNNER_GUI "$@"
 
 
 ### setenv.sh
-<details>
+<details name="linux">
 <summary>Sets up the standard environment for cTAKES.
 </summary>
 
@@ -292,7 +296,7 @@ FAST_PIPER=resources/org/apache/ctakes/clinical/pipeline/DefaultFastPipeline.pip
 
 
 ### ytexweb.sh
-<details>
+<details name="linux">
 <summary>Runs a local instance of the ytex web app.</summary>
 
 > [!NOTE]
@@ -320,6 +324,7 @@ java -cp "${CLASSPATH}" -XX:MaxPermSize=128m -Xmx512m org.eclipse.jetty.runner.R
 <details>
 <summary>Starts a GUI to fetch the cTAKES umls (snomed, rxnorm) dictionary.  
 </summary>
+
 A binary build of cTAKES does not include the cTAKES default dictionary lookup (NER) database. 
 This script will start a simple [GUI](cTAKES-UMLS-Package-Fetcher) that allows one-click download and installation of the dictionary database.  
 
@@ -347,6 +352,7 @@ cd %CURRENT_DIR%
 <details>
 <summary>Runs the default clinical pipeline with provided parameters.  
 </summary>
+
 This script runs the [default clinical pipeline](Introduction-to-Pipelines#Default-Clinical-Pipeline) only.  
 To run any other pipeline, use the runPiperFile script.  
 
@@ -394,6 +400,7 @@ cd %CURRENT_DIR%
 <details>
 <summary>Runs the pipeline in the piper file specified by -p {piperfile} with provided parameters.  
 </summary>
+
 This script runs any pipeline defined in a [piper file](Piper-Files).
 To run the [default clinical pipeline](Introduction-to-Pipelines#Default-Clinical-Pipeline), use the runClinicalPipeline script.  
 
@@ -453,6 +460,7 @@ cd %CURRENT_DIR%
 <details>
 <summary>Starts the Piper File Submitter GUI that can run a pipeline.  
 </summary>
+
 See: [Piper File Submitter GUI](Piper-File-Submitter).  
 
 ``` bat
