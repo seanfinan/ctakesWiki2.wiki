@@ -22,13 +22,17 @@
 ---
 ## Linux Mac shell scripts
 
-### getUmlsDictionary.sh
+
 <details name="linux">
-<summary>Starts a GUI to fetch the cTAKES umls (snomed, rxnorm) dictionary.  
+<summary>
+
+### getUmlsDictionary.sh
+
 </summary>
 
+Starts a GUI to fetch the cTAKES umls (snomed, rxnorm) dictionary.  
 A binary build of cTAKES does not include the cTAKES default dictionary lookup (NER) database. 
-This script will start a simple [GUI](cTAKES-UMLS-Package-Fetcher) that allows one-click download and installation of the dictionary database.  
+This script will start the [cTAKES UMLS Package Fetcher GUI](cTAKES-UMLS-Package-Fetcher) that allows one-click download and installation of the dictionary database.  
 
 ``` sh
 #!/bin/sh
@@ -321,12 +325,12 @@ java -cp "${CLASSPATH}" -XX:MaxPermSize=128m -Xmx512m org.eclipse.jetty.runner.R
 ## Windows batch shell scripts
 
 ### getUmlsDictionary.bat
-<details>
+<details name="windows">
 <summary>Starts a GUI to fetch the cTAKES umls (snomed, rxnorm) dictionary.  
 </summary>
 
 A binary build of cTAKES does not include the cTAKES default dictionary lookup (NER) database. 
-This script will start a simple [GUI](cTAKES-UMLS-Package-Fetcher) that allows one-click download and installation of the dictionary database.  
+This script will start the [cTAKES UMLS Package Fetcher GUI](cTAKES-UMLS-Package-Fetcher) that allows one-click download and installation of the dictionary database.  
 
 ``` bat
 @ECHO OFF
@@ -349,7 +353,7 @@ cd %CURRENT_DIR%
 
 
 ### runClinicalPipeline.bat
-<details>
+<details name="windows">
 <summary>Runs the default clinical pipeline with provided parameters.  
 </summary>
 
@@ -397,7 +401,7 @@ cd %CURRENT_DIR%
 
 
 ### runPiperFile.bat
-<details>
+<details name="windows">
 <summary>Runs the pipeline in the piper file specified by -p {piperfile} with provided parameters.  
 </summary>
 
@@ -457,7 +461,7 @@ cd %CURRENT_DIR%
 
 
 ### runPiperGUI.bat
-<details>
+<details name="windows">
 <summary>Starts the Piper File Submitter GUI that can run a pipeline.  
 </summary>
 
@@ -484,7 +488,7 @@ cd %CURRENT_DIR%
 
 
 ### runDictionaryCreator.bat
-<details>
+<details name="windows">
 <summary>Starts a GUI that can facilitate creation of a dictionary.  
 </summary>
 
@@ -511,7 +515,7 @@ cd %CURRENT_DIR%
 
 
 ### runPiperCreator.bat
-<details>
+<details name="windows">
 <summary>Starts a GUI that can facilitate creation of a pipeline.  
 </summary>
 
@@ -539,7 +543,7 @@ cd %CURRENT_DIR%
 
 
 ### runPiperSubmitter.bat
-<details>
+<details name="windows">
 <summary>Starts a GUI that can run a pipeline.  
 </summary>
 
@@ -568,7 +572,7 @@ cd %CURRENT_DIR%
 
 
 ### setenv.bat
-<details>
+<details name="windows">
 <summary>Sets up the standard environment for cTAKES.  
 </summary>
 
@@ -612,7 +616,7 @@ set FAST_PIPER=resources\org\apache\ctakes\clinical\pipeline\DefaultFastPipeline
 
 
 ### ytexweb.bat
-<details>
+<details name="windows">
 <summary>Runs a local instance of the ytex web app.</summary>
 
 > [!NOTE]
