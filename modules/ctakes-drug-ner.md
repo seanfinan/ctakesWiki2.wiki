@@ -5,7 +5,7 @@ It also provides the ability to specify which sections of a note contain drugs i
 within the narrative of the note.
 This allows for customized processing done on different sections and generally improves the quality of the annotations.
 
-> 
+
 [Annotation Engines](#Annotation-Engines)  
 [Output Writers](#Output-Writers)  
 [Utilities](#Utilities)  

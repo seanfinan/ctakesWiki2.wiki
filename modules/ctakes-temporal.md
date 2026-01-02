@@ -65,7 +65,7 @@ All the above annotators were trained and tested on colon cancer notes from the 
 14.	Styler IV, W.F., S. Bethard, S. Finan, et al., Temporal annotation in the clinical domain. Transactions of the Association for Computational Linguistics, 2014. 2: p. 143-154.  
 </details>
 
-> 
+
 [Annotation Engines](#Annotation-Engines)  
 [Output Writers](#Output-Writers)  
 [Utilities](#Utilities)  

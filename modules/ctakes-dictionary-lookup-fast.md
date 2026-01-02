@@ -176,7 +176,7 @@ This is changed in ```UmlsLookupAnnotator.xml```.
 </details>
 
 
-### Thread safe Dictionary Lookup (Default)
+### Thread safe Dictionary Lookup
 <details>
 <summary>Annotates clinically-relevant terms.  Terms must match dictionary entries exactly.</summary>
 

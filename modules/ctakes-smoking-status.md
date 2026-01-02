@@ -15,7 +15,7 @@ The definition of smoking status was adapted from I2B2 Natural Language Processi
 - UNKNOWN (U): The patient's record does not mention anything about smoking.
 
 
-> 
+
 [Annotation Engines](#Annotation-Engines)  
 
 

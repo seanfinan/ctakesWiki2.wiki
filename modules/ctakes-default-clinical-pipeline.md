@@ -1,5 +1,5 @@
 # ctakes-clinical-pipeline
-> 
+
 
 The [Default Clinical Pipeline](Introduction-to-Pipelines#Default-Clinical-Pipeline) produces the most commonly desired output from cTAKES.  
 This includes annotations for Anatomical sites, Signs/Symptoms,
@@ -8,7 +8,7 @@ For each annotation there are normalized UMLS CUIs, plus values for negation, un
 The Default Clinical Pipeline is a great place for the new user of a binary installation to start.
 New developers should look at the ctakes-examples project to start.
 
-> 
+ 
 [Piper Files](#Piper-Files)
 
 

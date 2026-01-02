@@ -1,7 +1,10 @@
 
-<details>
-<summary>The dictionary lookup annotator finds the entries from one or more dictionaries that match the
-document text in some way.</summary>summary>
+> [!IMPORTANT]
+> This module has been deprecated.  
+> The default cTAKES NER is now in the [dictionary lookup fast](ctakes-dictionary-lookup-fast) module.
+
+The dictionary lookup annotator finds the entries from one or more dictionaries that match the
+document text in some way.
 Within this annotator, these matches are called lookup hits.  
 The dictionary lookup annotator is very customizable.  
 It can look for matches where the words in the dictionary entries appear in the same order as
@@ -123,9 +126,8 @@ outlined above, you could do the following steps
     2b) Password
     2c) DriverClassName
     2d) URL
-</details>
 
-> 
+   
 [Annotation Engines](#Annotation-Engines)  
 
 

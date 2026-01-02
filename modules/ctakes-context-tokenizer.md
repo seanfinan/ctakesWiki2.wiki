@@ -9,7 +9,6 @@ This annotator creates annotations from one or more tokens, using surrounding to
 - TimeAnnotation
 An example of an annotation created from multiple tokens is a range that includes 2 numbers and a dash (e.g. 2-3).
 
-> 
 [Annotation Engines](#Annotation-Engines)  
 
 

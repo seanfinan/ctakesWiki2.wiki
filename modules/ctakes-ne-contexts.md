@@ -9,7 +9,7 @@ Similarly, the "status annotator" is the context annotator configured to identif
 To better understand the context annotator code you should start by reading the javadocs for the class 
 ```org.apache.ctakes.necontexts.ContextAnnotator.java```.  It provides a nice conceptual overview of how the code works.  
 
-> 
+
 [Annotation Engines](#Annotation-Engines)  
 [Piper Files](#Piper-Files)
 

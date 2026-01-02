@@ -25,11 +25,6 @@ which is a Markable, and the tail points to the next element in the list, or
 to a node of type EmptyFSList when the chain is complete.
 
 
-
-
-
-
-> 
 [Annotation Engines](#Annotation-Engines)  
 [Output Writers](#Output-Writers)  
 [Utilities](#Utilities)  

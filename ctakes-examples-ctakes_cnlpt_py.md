@@ -1,5 +1,5 @@
 # ctakes-examples-ctakes_cnlpt_py
-> 
+
 [Piper Files](#Piper-Files)
 
 

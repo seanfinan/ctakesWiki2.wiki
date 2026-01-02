@@ -4,7 +4,7 @@ The UIMA examples project provides a default wrapper from which we have borrowed
 We have created our own wrapper so that it will work better with our type system and to add features and supporting components.
  
 
-> 
+
 [Collection Readers](#Collection-Readers)  
 [Annotation Engines](#Annotation-Engines)  
 

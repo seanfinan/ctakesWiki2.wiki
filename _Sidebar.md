@@ -3,8 +3,8 @@
 
 ## [Home](Home)
 
-- **[New in v6](Differences+between+5.0+and+6.0)**
 - [New in v5](Differences+between+4.0+and+5.0)
+- **[New in v6](Differences+between+5.0+and+6.0)**
 - [Planned for v7](Planned-for-7.0)
 - [Videos](Videos)
 

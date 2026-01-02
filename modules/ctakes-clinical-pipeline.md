@@ -6,7 +6,7 @@ For each annotation there are normalized UMLS CUIs, plus values for negation, un
 The Default ClinicalPipeline is a great place for the new user of a binary installation to start.
 New developers should look at the ctakes-examples project to start.
 
-> 
+
 [Annotation Engines](#Annotation-Engines)  
 [Piper Files](#Piper-Files)
 

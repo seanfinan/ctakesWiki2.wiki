@@ -9,7 +9,7 @@ Each of these attributes illustrate how the "assertion" value of a named entity 
 The annotators set the value of their attribute using constants in
 ```org.apache.ctakes.typesystem.type.constants.CONST```
 
-> 
+
 [Collection Readers](#Collection-Readers)  
 [Annotation Engines](#Annotation-Engines)  
 [Output Writers](#Output-Writers)  
