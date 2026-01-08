@@ -8,7 +8,7 @@ So, if you want to get involved in cTAKES, there is almost certainly a role for 
 We are looking for people to:
 
 - Provide general feedback
-- Ask and answer questions on [mailing lists](Mailing-Lists)
+- Ask and answer questions on [mailing lists](Mailing-Lists.md)
 - Write or update documentation
 - Help new users
 - Test the code and report bugs
@@ -32,7 +32,7 @@ Apache defines it this way.
 ## Steps Toward Involvement
 
 Your first engagement with the project would probably be to subscribe to our 
-[mailing lists](Mailing-Lists) and to try out cTAKES as a user. 
+[mailing lists](Mailing-Lists.md) and to try out cTAKES as a user. 
 If this fits the bill or you see something you'd like to improve then possibly modify code or make other enhancements. 
 After working with the community for a little bit you will be recognized as someone who should have write access. 
 Being a committee member may be in your future.

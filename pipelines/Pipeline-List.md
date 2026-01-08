@@ -1,6 +1,6 @@
 Several [piper files](Piper-Files) are included in cTAKES that are capable of running typical pipelines, 
 including the [Default Clinical Pipeline](Introduction-to-Pipelines#Default-Clinical-Pipeline).  
-[Create your own piper file](Writing-Your-Piper-File) to extend these pipelines or build custom pipelines.  
+[Create your own piper file](Creating-Pipelines) to extend these pipelines or build custom pipelines.  
 There is a [flow diagram](Pipeline-Diagrams) of the basic pipelines that may also be helpful.
 <br/>
 The listed piper files are divided amongst the [cTAKES Modules](Code+Modules) based upon relevancy.

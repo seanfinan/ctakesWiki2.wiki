@@ -14,7 +14,7 @@
 - [Piper Files](Piper-Files)
 - [Running Pipelines](Running-a-Pipeline)
 - [Pipeline Components](Pipeline-Components)
-- [Creating Pipelines](Custom-Pipelines)
+- [Creating Pipelines](Creating-Pipelines)
 
 ### Running cTAKES
 
@@ -54,9 +54,17 @@
 - [Notes](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/notes/annotated)
 - [Annotations](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/annotation)
 
-[//]: # (### Code Modules)
-### [Code Modules](Code-Modules)
+### Code Modules
 
+- [Module Basics](Module-Basics)
+- [Essential Modules](Essential-Modules)
+- [for Basic Pipeline](Basic-Pipeline-Modules)
+- [for Default Pipeline](Default-Pipeline-Modules)
+- [for Relations](Clinical-Relation-Modules)
+- [for Temporal Information](Temporal-Information-Modules)
+- [for Coreferences](Coreference-Information-Modules)
+- [Creating Modules](Creating-Modules)
+- [Modules List](Code-Modules)
 
 ### General
 

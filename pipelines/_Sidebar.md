@@ -42,7 +42,7 @@
 
 ### Creating Custom Pipelines
 
-- [Manual Pipeline Creation](Writing-Your-Piper-File)
+- [Manual Pipeline Creation](Creating-Pipelines)
 - [Simple Pipeline Fabricator](Simple-Pipeline-Fabricator)
 - [Pipeline Installation Facility](Installation-Facility)
 

@@ -29,7 +29,7 @@ This script will start the [cTAKES UMLS Package Fetcher GUI](cTAKES-UMLS-Package
 # Requires Java 17
 
 # Sets up environment for cTAKES
-. ${HOME}/setenv.sh
+. "$(dirname "$0")/setenv.sh"
 
 cd $CTAKES_HOME
 
@@ -95,7 +95,7 @@ Optional standard parameters are:
 # Requires Java 17
 
 # Sets up environment for cTAKES
-. ${HOME}/setenv.sh
+. "$(dirname "$0")/setenv.sh"
 
 cd $CTAKES_HOME
 
@@ -180,7 +180,7 @@ See [Piper Commands, Allowing Command Line Specification](piper-commands#cli).
 # Requires Java 17
 
 # Sets up environment for cTAKES
-. ${HOME}/setenv.sh
+. "$(dirname "$0")/setenv.sh"
 
 cd $CTAKES_HOME
 
@@ -242,7 +242,7 @@ Starts the [Piper File Submitter GUI](Piper-File-Submitter), which can run any p
 # Requires Java 17
 
 # Sets up environment for cTAKES
-. ${HOME}/setenv.sh
+. "$(dirname "$0")/setenv.sh"
 
 cd $CTAKES_HOME
 
@@ -292,7 +292,7 @@ The dictionary created by the [Dictionary Creator GUI](Dictionary-Creator) conta
 # Requires Java 17
 
 # Sets up environment for cTAKES
-. ${HOME}/setenv.sh
+. "$(dirname "$0")/setenv.sh"
 
 cd $CTAKES_HOME
 
@@ -338,7 +338,7 @@ Starts the [Simple Pipeline Fabricator GUI](Simple-Pipeline-Fabricator), which c
 # Requires Java 17
 
 # Sets up environment for cTAKES
-. ${HOME}/setenv.sh
+. "$(dirname "$0")/setenv.sh"
 
 ALL_IMPL=""
 if [ "$1" = "-a" ]; then
