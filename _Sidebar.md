@@ -20,7 +20,7 @@
 
 - **[Using a GUI](Piper-File-Submitter)**
 - [Using Shell Scripts](Shell+Scripts)
-- [Using Source Code](Code-Classes) TODO
+- [Using Source Code](code/Code-Classes.md) TODO
 
 ### GUI Tools
 
@@ -65,6 +65,12 @@
 - [for Coreferences](Coreference-Information-Modules)
 - [Creating Modules](Creating-Modules)
 - [Modules List](Code-Modules)
+
+### Code Classes
+
+- [Introduction to Code](Introduction-to-Code)
+
+
 
 ### General
 
