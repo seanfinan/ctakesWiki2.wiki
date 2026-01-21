@@ -7,6 +7,6 @@ Sends document cas to the {@link PatientNoteStore} to be cached using the {@link
 * **Version:** %I%
 * **Since:** 9/26/2017
 
-## `@Override public void process( final JCas jCas ) throws AnalysisEngineProcessException`
+### `@Override public void process( final JCas jCas ) throws AnalysisEngineProcessException`
 
 Adds the primary view of this cas to a cache of views for patients. See {@link PatientNoteStore} {@inheritDoc}

@@ -6,28 +6,32 @@ Builds a new cas or populates an existing jcas with sections, their names and se
 * **Version:** %I%
 * **Since:** 9/22/2019
 
-## `public TextBySentenceBuilder startSection( final String name )`
+### `public TextBySentenceBuilder startSection( final String name )`
 
-* **Parameters:** `name` — name of the section.  This will be placed in the text and used to create an id: name_#
+* **Parameters:**
+    * `name` — name of the section.  This will be placed in the text and used to create an id: name_#
 * **Returns:** this builder.
 
-## `public TextBySentenceBuilder addSentence( final String text )`
+### `public TextBySentenceBuilder addSentence( final String text )`
 
 Places the given sentence text in the current section.
 
-* **Parameters:** `text` — text content of the sentence.
+* **Parameters:**
+    * `text` — text content of the sentence.
 * **Returns:** this builder.
 
-## `public JCas build() throws UIMAException`
+### `public JCas build() throws UIMAException`
 
 * **Returns:** a jcas created from scratch and populated with the sections and sentences added in this builder.
-* **Exceptions:** `UIMAException` — is the fresh jcas cannot be created.
+* **Exceptions:**
+  * `UIMAException` — is the fresh jcas cannot be created.
 
-## `public JCas populate( final JCas jCas )`
+### `public JCas populate( final JCas jCas )`
 
-* **Parameters:** `jCas` — ye olde ...
+* **Parameters:**
+    * `jCas` — ye olde ...
 * **Returns:** the given jcas populated with the sections and sentences added in this builder.
 
-## `static private final class SentenceSection`
+### `static private final class SentenceSection`
 
 internal storage device.

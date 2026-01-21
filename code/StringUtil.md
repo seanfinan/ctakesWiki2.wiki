@@ -6,7 +6,7 @@ Some simple String processes are performed so frequently in nlp that it is good 
 * **Version:** %I%
 * **Since:** 5/16/2017
 
-## `static public String[] fastSplit( final String line, final char c )`
+### `static public String[] fastSplit( final String line, final char c )`
 
 Splits a string using a character. Faster than String.split( regex )
 

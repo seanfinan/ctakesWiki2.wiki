@@ -6,10 +6,10 @@ Compares first by begin, then by end if the begins are equal.
 * **Version:** %I%
 * **Since:** 11/14/2017
 
-## `@Override public int compare( final TextSpan span1, final TextSpan span2 )`
+### `@Override public int compare( final TextSpan span1, final TextSpan span2 )`
 
 Compares first by begin, then by end if the begins are equal. {@inheritDoc}
 
-## `static public int compareIndices( final int begin1, final int begin2, final int end1, final int end2 )`
+### `static public int compareIndices( final int begin1, final int begin2, final int end1, final int end2 )`
 
 Compares first by begin, then by end if the begins are equal.

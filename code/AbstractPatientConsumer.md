@@ -8,23 +8,25 @@ Extend this annotator to consume a patient cas once the current patient name has
 * **Version:** %I%
 * **Since:** 9/27/2017
 
-## `@Override public String getEngineName()`
+### `@Override public String getEngineName()`
 
 {@inheritDoc}
 
-## `@Override public void initialize( final UimaContext context ) throws ResourceInitializationException`
+### `@Override public void initialize( final UimaContext context ) throws ResourceInitializationException`
 
 {@inheritDoc}
 
-## `@Override public void process( final JCas jCas ) throws AnalysisEngineProcessException`
+### `@Override public void process( final JCas jCas ) throws AnalysisEngineProcessException`
 
 {@inheritDoc}
 
-## `@Override public void collectionProcessComplete() throws AnalysisEngineProcessException`
+### `@Override public void collectionProcessComplete() throws AnalysisEngineProcessException`
 
 {@inheritDoc}
 
-## `abstract protected void processPatientCas( final JCas patientJcas ) throws AnalysisEngineProcessException`
+### `abstract protected void processPatientCas( final JCas patientJcas ) throws AnalysisEngineProcessException`
 
-* **Parameters:** `patientJcas` — JCas containing multiple views for a single patient.
-* **Exceptions:** `AnalysisEngineProcessException` — if there is some problem.
+* **Parameters:**
+    * `patientJcas` — JCas containing multiple views for a single patient.
+* **Exceptions:**
+  * `AnalysisEngineProcessException` — if there is some problem.

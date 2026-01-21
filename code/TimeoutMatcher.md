@@ -10,33 +10,36 @@ Proper usage is: try ( TimeoutMatcher finder = new TimeoutMatcher( "\\s+", "Hell
 * **Version:** %I%
 * **Since:** 11/5/2016
 
-## `public TimeoutMatcher( final String regex, final String text ) throws IllegalArgumentException`
+### `public TimeoutMatcher( final String regex, final String text ) throws IllegalArgumentException`
 
 Uses the default timeout of 1000 milliseconds
 
 * **Parameters:**
     * `regex` — regular expression
     * `text` — text to parse
-* **Exceptions:** `IllegalArgumentException` — if the regular expression is null or malformed
+* **Exceptions:**
+  * `IllegalArgumentException` — if the regular expression is null or malformed
 
-## `public TimeoutMatcher( final String regex, final String text, final int timeoutMillis ) throws IllegalArgumentException`
+### `public TimeoutMatcher( final String regex, final String text, final int timeoutMillis ) throws IllegalArgumentException`
 
 * **Parameters:**
     * `regex` — regular expression
     * `text` — text to parse
     * `timeoutMillis` — milliseconds at which the regex match should abort, between 100 and 10000
-* **Exceptions:** `IllegalArgumentException` — if the regular expression is null or malformed
+* **Exceptions:**
+  * `IllegalArgumentException` — if the regular expression is null or malformed
 
-## `public TimeoutMatcher( final Pattern pattern, final String text ) throws IllegalArgumentException`
+### `public TimeoutMatcher( final Pattern pattern, final String text ) throws IllegalArgumentException`
 
 Uses the default timeout of 1000 milliseconds
 
 * **Parameters:**
     * `pattern` — Pattern compiled from a regular expression
     * `text` — text to parse
-* **Exceptions:** `IllegalArgumentException` — if the pattern is null or malformed
+* **Exceptions:**
+  * `IllegalArgumentException` — if the pattern is null or malformed
 
-## `public TimeoutMatcher( final Pattern pattern, final String text, final int timeoutMillis ) throws IllegalArgumentException`
+### `public TimeoutMatcher( final Pattern pattern, final String text, final int timeoutMillis ) throws IllegalArgumentException`
 
 Uses the default timeout of 1000 milliseconds
 
@@ -44,21 +47,22 @@ Uses the default timeout of 1000 milliseconds
     * `pattern` — Pattern compiled from a regular expression
     * `text` — text to parse
     * `timeoutMillis` — milliseconds at which the regex match should abort, between 100 and 10000
-* **Exceptions:** `IllegalArgumentException` — if the pattern is null or malformed
+* **Exceptions:**
+  * `IllegalArgumentException` — if the pattern is null or malformed
 
-## `public Matcher nextMatch()`
+### `public Matcher nextMatch()`
 
 * **Returns:** a matcher representing the next call to {@link Matcher#find()}
 
-## `@Override public void close()`
+### `@Override public void close()`
 
 shut down the executor {@inheritDoc}
 
-## `private final class RegexCallable implements Callable<Matcher>`
+### `private final class RegexCallable implements Callable<Matcher>`
 
 Simple Callable that runs a {@link Matcher} on text
 
-## `@Override public Matcher call()`
+### `@Override public Matcher call()`
 
 {@inheritDoc}
 

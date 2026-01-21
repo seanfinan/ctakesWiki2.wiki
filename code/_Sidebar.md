@@ -1,4 +1,5 @@
 [![Apache cTAKES](images/ctakes_logo.jpg)](Home)
+[![Apache cTAKES](images/ctakes_logo.jpg)](Home)
 
 
 ### [Home](Home)
@@ -14,7 +15,11 @@
 &nbsp;&nbsp;&nbsp; [PatientViewUtil](PatientViewUtil)  
 **pipeline**  
 &nbsp;&nbsp;&nbsp; [PipeBitLocator](PipeBitLocator)  
-
+&nbsp;&nbsp;&nbsp; [PipelineBuilder](PipelineBuilder)  
+&nbsp;&nbsp;&nbsp; [PiperFileReader](PiperFileReader)  
+&nbsp;&nbsp;&nbsp; [PiperFileRunner](PiperFileRunner)  
+**resource**  
+&nbsp;&nbsp;&nbsp; [FileLocator](FileLocator)  
 **util**  
 &nbsp;&nbsp;&nbsp; [CalendarUtil](CalendarUtil)  
 &nbsp;&nbsp;&nbsp; [MutableUimaContext](MutableUimaContext)  
@@ -35,14 +40,11 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [JCasBuilder](JCasBuilder)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [TextBySectionBuilder](TextBySectionBuilder)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [TextBySentenceBuilder](TextBySentenceBuilder)  
-&nbsp;&nbsp;&nbsp;&nbsp; **external**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [SystemUtil](SystemUtil)  
 &nbsp;&nbsp;&nbsp;&nbsp; **log**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [DotLogger](DotLogger)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [FinishedLogger](FinishedLogger)  
 &nbsp;&nbsp;&nbsp;&nbsp; **regex**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [RegexSpanFinder](RegexSpanFinder)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [ThreadString](ThreadString)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [TimeoutMatcher](TimeoutMatcher)  
 &nbsp;&nbsp;&nbsp;&nbsp;  **textspan**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [DefaultAspanComparator](DefaultAspanComparator)  

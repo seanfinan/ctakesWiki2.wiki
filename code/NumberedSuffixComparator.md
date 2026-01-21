@@ -1,5 +1,3 @@
-# Documentation
-
 ## `public class NumberedSuffixComparator implements Comparator<String>`
 
 Compares to strings that may contain numbers, such that: "abc_10" > "abc_2" "abc_010" > "abc_10";
@@ -8,11 +6,11 @@ Compares to strings that may contain numbers, such that: "abc_10" > "abc_2" "abc
 * **Version:** %I%
 * **Since:** 8/25/2017
 
-## `@Override public int compare( final String text1, final String text2 )`
+### `@Override public int compare( final String text1, final String text2 )`
 
 {@inheritDoc}
 
-## `static private int compareNumText( final String numText1, final String numText2 )`
+### `static private int compareNumText( final String numText1, final String numText2 )`
 
 * **Parameters:**
     * `numText1` — filled with digits

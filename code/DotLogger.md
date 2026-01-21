@@ -6,11 +6,11 @@ Dot Logger Usable in try as resource blocks. Logs a dot every 0.5 seconds until 
 * **Version:** %I%
 * **Since:** 3/18/2016
 
-## `public DotLogger()`
+### `public DotLogger()`
 
 Starts the Dot Logging.
 
-## `public DotLogger( final String message, final Object ... arguments )`
+### `public DotLogger( final String message, final Object ... arguments )`
 
 * **Parameters:**
     * `message` — a message to log before dots.
@@ -18,7 +18,7 @@ Starts the Dot Logging.
 
       Starts the Dot Logging with a starting message.
 
-## `public DotLogger( final Logger logger, final String message, final Object ... arguments )`
+### `public DotLogger( final Logger logger, final String message, final Object ... arguments )`
 
 * **Parameters:**
     * `logger` — a specific logger to use for the message.
@@ -27,6 +27,6 @@ Starts the Dot Logging.
 
       Starts the Dot Logging with a starting message.
 
-## `@Override public void close() throws IOException`
+### `@Override public void close() throws IOException`
 
 {@inheritDoc}

@@ -8,14 +8,16 @@ Proper usage is: try ( RegexSpanFinder finder = new RegexSpanFinder( "\\s+" ) ) 
 * **Version:** %I%
 * **Since:** 11/5/2016
 
-## `public RegexSpanFinder( final String regex ) throws IllegalArgumentException`
+### `public RegexSpanFinder( final String regex ) throws IllegalArgumentException`
 
 Uses the default timeout of 1000 milliseconds
 
-* **Parameters:** `regex` — regular expression
-* **Exceptions:** `IllegalArgumentException` — if the regular expression is null or malformed
+* **Parameters:**
+    * `regex` — regular expression
+* **Exceptions:**
+  * `IllegalArgumentException` — if the regular expression is null or malformed
 
-## `public RegexSpanFinder( final String regex, final int flags, final int timeoutMillis ) throws IllegalArgumentException`
+### `public RegexSpanFinder( final String regex, final int flags, final int timeoutMillis ) throws IllegalArgumentException`
 
 Uses the default timeout of 1000 milliseconds
 
@@ -23,45 +25,51 @@ Uses the default timeout of 1000 milliseconds
     * `regex` — regular expression
     * `flags` — pattern flags; CASE_INSENSITIVE, etc.
     * `timeoutMillis` — milliseconds at which the regex match should abort, between 100 and 10000
-* **Exceptions:** `IllegalArgumentException` — if the regular expression is null or malformed
+* **Exceptions:**
+  * `IllegalArgumentException` — if the regular expression is null or malformed
 
-## `public RegexSpanFinder( final String regex, final int timeoutMillis ) throws IllegalArgumentException`
+### `public RegexSpanFinder( final String regex, final int timeoutMillis ) throws IllegalArgumentException`
 
 * **Parameters:**
     * `regex` — regular expression
     * `timeoutMillis` — milliseconds at which the regex match should abort, between 100 and 10000
-* **Exceptions:** `IllegalArgumentException` — if the regular expression is null or malformed
+* **Exceptions:**
+  * `IllegalArgumentException` — if the regular expression is null or malformed
 
-## `public RegexSpanFinder( final Pattern pattern ) throws IllegalArgumentException`
+### `public RegexSpanFinder( final Pattern pattern ) throws IllegalArgumentException`
 
 Uses the default timeout of 1000 milliseconds
 
-* **Parameters:** `pattern` — Pattern compiled from a regular expression
-* **Exceptions:** `IllegalArgumentException` — if the pattern is null or malformed
+* **Parameters:**
+    * `pattern` — Pattern compiled from a regular expression
+* **Exceptions:**
+  * `IllegalArgumentException` — if the pattern is null or malformed
 
-## `public RegexSpanFinder( final Pattern pattern, final int timeoutMillis ) throws IllegalArgumentException`
+### `public RegexSpanFinder( final Pattern pattern, final int timeoutMillis ) throws IllegalArgumentException`
 
 Uses the default timeout of 1000 milliseconds
 
 * **Parameters:**
     * `pattern` — Pattern compiled from a regular expression
     * `timeoutMillis` — milliseconds at which the regex match should abort, between 100 and 10000
-* **Exceptions:** `IllegalArgumentException` — if the pattern is null or malformed
+* **Exceptions:**
+  * `IllegalArgumentException` — if the pattern is null or malformed
 
-## `public List<Pair<Integer>> findSpans( final String text )`
+### `public List<Pair<Integer>> findSpans( final String text )`
 
-* **Parameters:** `text` — text in which a find should be conducted
+* **Parameters:**
+    * `text` — text in which a find should be conducted
 * **Returns:** List of Integer Pairs representing text span begin and end offsets
 
-## `@Override public void close()`
+### `@Override public void close()`
 
 shut down the executor {@inheritDoc}
 
-## `static private final class RegexCallable implements Callable<List<Pair<Integer>>>`
+### `static private final class RegexCallable implements Callable<List<Pair<Integer>>>`
 
 Simple Callable that runs a {@link Matcher} on text to find text span begin and end offsets
 
-## `@Override public List<Pair<Integer>> call()`
+### `@Override public List<Pair<Integer>> call()`
 
 {@inheritDoc}
 

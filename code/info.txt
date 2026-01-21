@@ -2,3 +2,110 @@ Javadoc to Markdown performed using https://delight-im.github.io/Javadoc-to-Mark
 
 Many files are empty at this time.  Javadocs need to be added to code.
 
+
+--- main sidebar ---
+
+### Pipelines
+...
+[Pipe Bits](Intro to bits ...
+[Example Pipelines](Example Pipelines)
+
+### cTAKES Code
+[Introduction to Code](Introduction-to-Code)
+[Java API]( ...
+[Maven Modules](Maven Modules)
+[Java Classes] ...
+[Python API]( ...  -> PBJ
+[Python Modules] ...  -> PBJ
+[Python Classes] ...  -> PBJ
+
+
+---- pipelines sidebar ----
+
+### Example Pipelines
+[Example Pipelines](Example-Pipelines)
+    > examples use piper files, do not cover all capabilities of cTAKES, etc.  Table: Name|Desc|Complexity|Inputs|Outputs.
+[](Files-to-CUI-Tables)
+[](Files-to-CUI-XMIs)
+[](XMIs-to-Kitchen-Sink)
+[](Saving XMI Restarts)
+    > XMIs along pipeline in different subdirectories, can reload at different steps later, good if a step is an LLM that you don't want to run over and over.
+[PBJ Pipelines]( ...  -> PBJ
+
+
+
+---- code sidebar ----
+### cTAKES Code Concepts
+[Introduction to Code](Introduction-to-Code)
+[cTAKES Code Concepts](Code-Concepts)
+
+### cTAKES API
+[Piper API](Piper Files ...
+[Piper Examples](Piper-Examples-List)
+[Java API]( ...
+[Java Examples]( ...
+    [Reader ...
+    [Annotator ...
+    [Writer ...
+[Python API]( ...  -> PBJ
+[Python Examples]( ...  -> PBJ
+
+### Maven Modules
+[Introduction to Modules](Code Modules)
+[Essential Modules](Essential-Modules)
+[Base NLP Modules](Base-NLP-Modules)
+[Annotation Property Modules]( ...
+[Relation Modules (relation, temporal, coref)
+[Creating Modules]( ...
+
+### Java Classes
+[Introduction to Classes]( ...
+[ctakes-core](ctakes-core)
+[ctakes-util](ctakes-util)
+
+### Python Modules
+[PBJ]( ...
+
+### Python Classes
+[PBJ]( ...
+
+
+
+----- maven modules sidebar -----
+### Maven Modules
+[Introduction to Modules](Maven-Modules)
+[Essential Modules](Essential-Modules)
+[Base NLP Modules](Base-NLP-Modules)
+[Annotation Property Modules]( ...
+[Relation Modules (relation, temporal, coref)
+
+### Custom Maven Modules
+[Module Creation]( ...
+[Module Extension]( ...
+
+### Maven Module List
+[ctakes-core]( ...
+...
+
+
+
+----- ctakes-core sidebar -----
+### ctakes-core
+[Introduction](Introduction-to-ctakes-core)
+[Pipeline Bits](ctakes-core-Pipeline-Bits)  <- currently ctakes-core.md  Extract/Separate
+    [Readers](ctakes-core-Readers)
+    [Annotators](ctakes-core-Annotators)
+    [Writers](ctakes-core-Writers)
+    [Utilities](ctakes-core-Utilities)
+[Code Classes](ctakes-core-Code-Classes)
+    [Class 1-n ...
+
+----- ctakes-pos, ctakes-chunker
+
+----- ctakes-dictionary-lookup-fast sidebar -----
+
+----- ctakes-assertion, ctakes-ne-contexts sidebar -----
+
+----- ctakes-relations, ctakes-temporal sidebar, ctakes-coref sidebar -----
+
+----- ctakes-gui,
