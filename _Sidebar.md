@@ -1,6 +1,5 @@
 [![Apache cTAKES](images/ctakes_logo.jpg)](Home)
 
-
 ## [Home](Home)
 
 - [New in v5](Differences+between+4.0+and+5.0)
@@ -10,17 +9,12 @@
 
 ### Pipelines
 
-- **[Pipeline Basics](Introduction-to-Pipelines)**
+- **[Introduction to Pipelines](Introduction-to-Pipelines)**
 - [Piper Files](Piper-Files)
 - [Running Pipelines](Running-a-Pipeline)
-- [Pipeline Components](Pipeline-Components)
 - [Creating Pipelines](Creating-Pipelines)
-
-### Running cTAKES
-
-- **[Using a GUI](Piper-File-Submitter)**
-- [Using Shell Scripts](Shell+Scripts)
-- [Using Source Code](code/Code-Classes.md) TODO
+- [Pipeline Components](Pipeline-Components)
+- [Creating Components](Creating-Components)
 
 ### GUI Tools
 
@@ -30,12 +24,22 @@
 - [Simple Pipeline Fabricator](Simple-Pipeline-Fabricator)
 - [Pipeline Installation Facility](Installation-Facility)
 
-### Pipeline Components
+### cTAKES Code
+- [Coding with cTAKES](Coding-with-cTAKES)
+- [Java API](Java-API)
+- [Python API](Python-API)
 
-- [Collection Readers](Collection-Readers)
-- [Annotation Engines](Annotation-Engines)
-- [Output Writers](Writers-or-Consumers)
-- [Utilities](Utilities)
+### Code Modules
+
+- [Module Basics](Module-Basics)
+- [Essential Modules](Essential-Modules)
+- [for Basic Pipeline](Basic-Pipeline-Modules)
+- [for Default Pipeline](Default-Pipeline-Modules)
+- [for Relations](Clinical-Relation-Modules)
+- [for Temporal Information](Temporal-Information-Modules)
+- [for Coreferences](Coreference-Information-Modules)
+- [Creating Modules](Creating-Modules)
+- [Modules List](Code-Modules)
 
 ### Python Bridge to Java
 
@@ -54,21 +58,6 @@
 - [Notes](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/notes/annotated)
 - [Annotations](https://github.com/apache/ctakes/blob/main/ctakes-examples/src/user/resources/org/apache/ctakes/examples/annotation)
 
-### Code Modules
-
-- [Module Basics](Module-Basics)
-- [Essential Modules](Essential-Modules)
-- [for Basic Pipeline](Basic-Pipeline-Modules)
-- [for Default Pipeline](Default-Pipeline-Modules)
-- [for Relations](Clinical-Relation-Modules)
-- [for Temporal Information](Temporal-Information-Modules)
-- [for Coreferences](Coreference-Information-Modules)
-- [Creating Modules](Creating-Modules)
-- [Modules List](Code-Modules)
-
-### Code Classes
-
-- [Introduction to Code](Introduction-to-Code)
 
 
 

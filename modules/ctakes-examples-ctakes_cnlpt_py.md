@@ -47,7 +47,7 @@
 > $\textcolor{gray}{\textsf{// \\$ArtemisBroker will substitute the value of this cTAKES pipeline's value for ArtemisBroker. }}$<br>
 > $\textcolor{gray}{\textsf{// }}$<br>
 > <br>
-> $\textcolor{green}{\textbf{add}}$ [CtakesRunner](ctakes-core#CtakesRunner) $\textcolor{purple}{\textbf{Pipeline}}$= $\textcolor{violet}{\textsf{"-p PbjThirdStep -o \\$OutputDirectory -a \\$ArtemisBroker"}}$<br>
+> $\textcolor{green}{\textbf{add}}$ [CtakesRunner](../core/ctakes-core.md#CtakesRunner) $\textcolor{purple}{\textbf{Pipeline}}$= $\textcolor{violet}{\textsf{"-p PbjThirdStep -o \\$OutputDirectory -a \\$ArtemisBroker"}}$<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -56,12 +56,12 @@
 > <br>
 > $\textcolor{gray}{\textsf{// pip the cnlp\\_transformers project and its dependencies. }}$<br>
 > $\textcolor{gray}{\textsf{//add PythonRunner Command="-m pip install resources/org/apache/ctakes/examples/ctakes\\_cnlpt\\_py/" Wait=yes }}$<br>
-> $\textcolor{green}{\textbf{add}}$ [PythonPipper](ctakes-core#PythonPipper) $\textcolor{purple}{\textbf{PipPackage}}$= $\textcolor{violet}{\textsf{"resources/org/apache/ctakes/examples/ctakes\\_cnlpt\\_py/"}}$ $\textcolor{purple}{\textbf{Wait}}$= $\textcolor{violet}{\textsf{yes}}$<br>
+> $\textcolor{green}{\textbf{add}}$ [PythonPipper](../core/ctakes-core.md#PythonPipper) $\textcolor{purple}{\textbf{PipPackage}}$= $\textcolor{violet}{\textsf{"resources/org/apache/ctakes/examples/ctakes\\_cnlpt\\_py/"}}$ $\textcolor{purple}{\textbf{Wait}}$= $\textcolor{violet}{\textsf{yes}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// There is a fixed order to queue specification in python pipelines. }}$<br>
 > $\textcolor{gray}{\textsf{// The incoming (receiver) queue is named first, the outgoing (sender) queue is named second. }}$<br>
 > $\textcolor{gray}{\textsf{// TODO: Right now cnlpt isn't using --output\\_dir.  Need to figure out why. }}$<br>
-> $\textcolor{green}{\textbf{add}}$ [PythonRunner](ctakes-core#PythonRunner) $\textcolor{purple}{\textbf{Command}}$= $\textcolor{violet}{\textsf{"-m ctakes\\_cnlpt.negation\\_pipeline --receive\\_queue JavaToPy --send\\_queue PyToJava --output\\_dir \\$OutputDirectory"}}$<br>
+> $\textcolor{green}{\textbf{add}}$ [PythonRunner](../core/ctakes-core.md#PythonRunner) $\textcolor{purple}{\textbf{Command}}$= $\textcolor{violet}{\textsf{"-m ctakes\\_cnlpt.negation\\_pipeline --receive\\_queue JavaToPy --send\\_queue PyToJava --output\\_dir \\$OutputDirectory"}}$<br>
 > <br>
 > <br>
 > $\textcolor{gray}{\textsf{// }}$<br>
@@ -69,7 +69,7 @@
 > $\textcolor{gray}{\textsf{// }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
-> $\textcolor{magenta}{\textbf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [DefaultTokenizerPipeline](../core/ctakes-core.md#Default-Tokenizer-Pipeline)<br>
 > $\textcolor{magenta}{\textbf{load}}$ [DictionarySubPipe](ctakes-dictionary-lookup-fast#Dictionary-Sub-Pipe)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Send CAS to Artemis at the specified queue.  Send stop signal when processing has finished. }}$<br>

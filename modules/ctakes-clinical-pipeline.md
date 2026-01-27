@@ -43,7 +43,7 @@ No available configuration parameters.
 > $\textcolor{olive}{\textbf{set}}$ $\textcolor{purple}{\textbf{WriteBanner}}$= $\textcolor{violet}{\textsf{yes}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
-> $\textcolor{magenta}{\textbf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [DefaultTokenizerPipeline](../core/ctakes-core.md#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
 > $\textcolor{green}{\textbf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
@@ -73,7 +73,7 @@ No available configuration parameters.
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a plaintext document processing pipeline with Sections, paragraphs and lists. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Advanced Tokenization: Regex sectionization, Paragraphs, Lists }}$<br>
-> $\textcolor{magenta}{\textbf{load}}$ [FullTokenizerPipeline](ctakes-core#Full-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [FullTokenizerPipeline](../core/ctakes-core.md#Full-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
 > $\textcolor{green}{\textbf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
@@ -102,7 +102,7 @@ No available configuration parameters.
 > threads 3<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
-> $\textcolor{magenta}{\textbf{load}}$ [TsDefaultTokenizerPipeline](ctakes-core#Ts-Default-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [TsDefaultTokenizerPipeline](../core/ctakes-core.md#Ts-Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
 > $\textcolor{green}{\textbf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>
@@ -131,7 +131,7 @@ No available configuration parameters.
 > threads 3<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Advanced Tokenization: Regex sectionization, Paragraphs, Lists }}$<br>
-> $\textcolor{magenta}{\textbf{load}}$ [TsFullTokenizerPipeline](ctakes-core#Ts-Full-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textbf{load}}$ [TsFullTokenizerPipeline](../core/ctakes-core.md#Ts-Full-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
 > $\textcolor{green}{\textbf{add}}$ [ContextDependentTokenizerAnnotator](ctakes-context-tokenizer#Context-Dependent-Annotator)<br>

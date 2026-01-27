@@ -1,27 +1,23 @@
 [![Apache cTAKES](images/ctakes_logo.jpg)](Home)
 
-
 ### [Home](Home)
-
 
 ### Pipeline Basics
 
 - **[Introduction to Pipelines](Introduction-to-Pipelines)**
-- [Included Pipelines](Pipeline-List)
-- [Pipeline Diagrams](Pipeline-Diagrams)
-
+  - [Included Pipelines](Pipeline-List)
+  - [Pipeline Diagrams](Pipeline-Diagrams)
 
 ### Piper Files
 
 - **[Introduction to Piper Files](Piper-Files)**
-- [Piper Commands](Piper-Commands)
+  - [Piper Commands](Piper-Commands)
   - [Setting a Collection Reader](Piper-Commands#Setting-a-Collection-Reader)
   - [Adding an Annotator](Piper-Commands#adding-an-annotator)
   - [Setting Variable Values](Piper-Commands#setting-a-variable-value)
   - [Loading external Piper Files](Piper-Commands#loading-an-external-piper-file)
   - [Specifying Folders/Packages](Piper-Commands#specifying-a-directory-or-package)
   - [Using Variable Value Substitution](Piper-Commands#Using-Variable-Value-Substitution)
-
 
 ### Running Pipelines
 
@@ -31,21 +27,24 @@
   - [PiperFileRunner Java Class]()
   - [PipelineBuilder Java Class]()
 
+### Creating Custom Pipelines
+
+- [Creating Pipelines](Creating-Pipelines)
+  - [Manual Pipeline Creation](Creating-Pipelines)
+  - [Simple Pipeline Fabricator](Simple-Pipeline-Fabricator)
+  - [Pipeline Installation Facility](Installation-Facility)
 
 ### Pipeline Components
 
-- [Collection Readers](Collection-Readers)
-- [Annotation Engines](Annotation-Engines)
-- [Output Writers](Output-Writers)
-- [Utilities](Utilities)
-
-
-### Creating Custom Pipelines
-
-- [Manual Pipeline Creation](Creating-Pipelines)
-- [Simple Pipeline Fabricator](Simple-Pipeline-Fabricator)
-- [Pipeline Installation Facility](Installation-Facility)
-
+- [Pipeline Components](Pipeline-Components)
+  - [Collection Readers](Collection-Readers)
+  - [Annotation Engines](Annotation-Engines)
+  - [Output Writers](Output-Writers)
+  - [Utilities](Utilities)
+- [Creating Components](Creating-Components)
+  - [Collection Reader](Create-Collection-Reader)
+  - [Annotation Engine](Create-Annotation-Engine)
+  - [Output Writer](Create-Output-Writer)
 
 ### General
 

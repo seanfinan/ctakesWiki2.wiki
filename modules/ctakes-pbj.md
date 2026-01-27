@@ -263,7 +263,7 @@ There is an example of the same thing, but with three separate communicating pip
 > <br>
 > $\textcolor{gray}{\textsf{// Force a stop, just in case some external process is trying to stay connected. }}$<br>
 > $\textcolor{gray}{\textsf{// To disable the forced exit, use "set ForceExit=no" }}$<br>
-> $\textcolor{green}{\textbf{addLast}}$ [ExitForcer](ctakes-core#ExitForcer) $\textcolor{purple}{\textbf{Pause}}$= $\textcolor{violet}{\textsf{3}}$<br>
+> $\textcolor{green}{\textbf{addLast}}$ [ExitForcer](../core/ctakes-core.md#ExitForcer) $\textcolor{purple}{\textbf{Pause}}$= $\textcolor{violet}{\textsf{3}}$<br>
 </details>
 
 
@@ -291,7 +291,7 @@ There is an example of the same thing, but with three separate communicating pip
 > <br>
 > $\textcolor{gray}{\textsf{// Force a stop, just in case some external process is trying to stay connected. }}$<br>
 > $\textcolor{gray}{\textsf{// To disable the forced exit, use "set ForceExit=no" }}$<br>
-> $\textcolor{green}{\textbf{addLast}}$ [ExitForcer](ctakes-core#ExitForcer) $\textcolor{purple}{\textbf{Pause}}$= $\textcolor{violet}{\textsf{3}}$<br>
+> $\textcolor{green}{\textbf{addLast}}$ [ExitForcer](../core/ctakes-core.md#ExitForcer) $\textcolor{purple}{\textbf{Pause}}$= $\textcolor{violet}{\textsf{3}}$<br>
 </details>
 
 

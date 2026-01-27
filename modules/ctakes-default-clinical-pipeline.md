@@ -27,7 +27,7 @@ New developers should look at the ctakes-examples project to start.
 > $\textcolor{olive}{\textsf{set}}$ $\textcolor{purple}{\textsf{WriteBanner}}$= $\textcolor{violet}{\textsf{yes}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](ctakes-core#Default-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [DefaultTokenizerPipeline](../core/ctakes-core.md#Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ContextDependentTokenizerAnnotator}}$<br>
@@ -57,7 +57,7 @@ New developers should look at the ctakes-examples project to start.
 > $\textcolor{gray}{\textsf{// Commands and parameters to create a plaintext document processing pipeline with Sections, paragraphs and lists. }}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Advanced Tokenization: Regex sectionization, Paragraphs, Lists }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [FullTokenizerPipeline](ctakes-core#Full-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [FullTokenizerPipeline](../core/ctakes-core.md#Full-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ContextDependentTokenizerAnnotator}}$<br>
@@ -86,7 +86,7 @@ New developers should look at the ctakes-examples project to start.
 > threads 3<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Load a simple token processing pipeline from another pipeline file }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsDefaultTokenizerPipeline](ctakes-core#Ts-Default-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsDefaultTokenizerPipeline](../core/ctakes-core.md#Ts-Default-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ContextDependentTokenizerAnnotator}}$<br>
@@ -115,7 +115,7 @@ New developers should look at the ctakes-examples project to start.
 > threads 3<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Advanced Tokenization: Regex sectionization, Paragraphs, Lists }}$<br>
-> $\textcolor{magenta}{\textsf{load}}$ [TsFullTokenizerPipeline](ctakes-core#Ts-Full-Tokenizer-Pipeline)<br>
+> $\textcolor{magenta}{\textsf{load}}$ [TsFullTokenizerPipeline](../core/ctakes-core.md#Ts-Full-Tokenizer-Pipeline)<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add non-core annotators }}$<br>
 > $\textcolor{green}{\textsf{add}}$ $\textcolor{blue}{\textsf{ContextDependentTokenizerAnnotator}}$<br>

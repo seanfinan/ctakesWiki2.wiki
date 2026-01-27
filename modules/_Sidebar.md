@@ -1,24 +1,20 @@
 [![Apache cTAKES](images/ctakes_logo.jpg)](Home)
 
-
 ### [Home](Home)
-
 
 ### Code Modules
 
 - [Module Basics](Module-Basics)
-- [Essential Modules](Essential-Modules)
+- [Essential Modules](../code/Essential-Modules.md)
 - [for Basic Pipeline](Basic-Pipeline-Modules)
 - [for Default Pipeline](Default-Pipeline-Modules)
 - [for Relations](Clinical-Relation-Modules)
 - [for Temporal Information](Temporal-Information-Modules)
 - [for Coreferences](Coreference-Information-Modules)
 
-
 ### Creating Modules
 
 - [Manual Module Creation](Creating-Modules)
-
 
 ### Module List
 
@@ -29,7 +25,7 @@
 - [ctakes-clinical-pipeline](ctakes-clinical-pipeline)
 - [ctakes-constituency-parser](ctakes-constituency-parser)
 - [ctakes-context-tokenizer](ctakes-context-tokenizer)
-- [ctakes-core](ctakes-core)
+- [ctakes-core](../core/ctakes-core.md)
 - [ctakes-coreference](ctakes-coreference)
 - [ctakes-dependency-parser](ctakes-dependency-parser)
 - [ctakes-dictionary-lookup](ctakes-dictionary-lookup)

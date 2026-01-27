@@ -534,14 +534,14 @@ No available configuration parameters.
 > $\textcolor{orange}{\textbf{package}}$ $\textcolor{blue}{\textsf{org.apache.ctakes.assertion.medfacts.cleartk}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add the cleartk attribute engines, logging for them as a block }}$<br>
-> $\textcolor{green}{\textbf{add}}$ [StartFinishLogger](ctakes-core#Start-or-Finish-Logger) $\textcolor{purple}{\textbf{LOGGER\\_NAME}}$= $\textcolor{violet}{\textsf{CleartkAnalysisEngine}}$ $\textcolor{purple}{\textbf{LOGGER\\_TASK}}$= $\textcolor{violet}{\textsf{"Assigning Attributes"}}$<br>
+> $\textcolor{green}{\textbf{add}}$ [StartFinishLogger](../core/ctakes-core.md#Start-or-Finish-Logger) $\textcolor{purple}{\textbf{LOGGER\\_NAME}}$= $\textcolor{violet}{\textsf{CleartkAnalysisEngine}}$ $\textcolor{purple}{\textbf{LOGGER\\_TASK}}$= $\textcolor{violet}{\textsf{"Assigning Attributes"}}$<br>
 > $\textcolor{green}{\textbf{addDescription}}$ [PolarityCleartkAnalysisEngine](ctakes-assertion#Negation-Annotator-(ClearTK))<br>
 > $\textcolor{green}{\textbf{addDescription}}$ $\textcolor{blue}{\textsf{UncertaintyCleartkAnalysisEngine}}$<br>
 > $\textcolor{green}{\textbf{addDescription}}$ [HistoryCleartkAnalysisEngine](ctakes-assertion#History-of-ClearTK-Annotator)<br>
 > $\textcolor{green}{\textbf{addDescription}}$ [ConditionalCleartkAnalysisEngine](ctakes-assertion#ClearTK-Conditional-Annotator)<br>
 > $\textcolor{green}{\textbf{addDescription}}$ [GenericCleartkAnalysisEngine](ctakes-assertion#Generic-Status-ClearTK-Annotator)<br>
 > $\textcolor{green}{\textbf{addDescription}}$ $\textcolor{blue}{\textsf{SubjectCleartkAnalysisEngine}}$<br>
-> $\textcolor{green}{\textbf{add}}$ [StartFinishLogger](ctakes-core#Start-or-Finish-Logger) $\textcolor{purple}{\textbf{LOGGER\\_NAME}}$= $\textcolor{violet}{\textsf{CleartkAnalysisEngine}}$ $\textcolor{purple}{\textbf{LOGGER\\_TASK}}$= $\textcolor{violet}{\textsf{"Assigning Attributes"}}$<br>
+> $\textcolor{green}{\textbf{add}}$ [StartFinishLogger](../core/ctakes-core.md#Start-or-Finish-Logger) $\textcolor{purple}{\textbf{LOGGER\\_NAME}}$= $\textcolor{violet}{\textsf{CleartkAnalysisEngine}}$ $\textcolor{purple}{\textbf{LOGGER\\_TASK}}$= $\textcolor{violet}{\textsf{"Assigning Attributes"}}$<br>
 </details>
 
 
@@ -563,14 +563,14 @@ No available configuration parameters.
 > $\textcolor{orange}{\textbf{package}}$ $\textcolor{blue}{\textsf{org.apache.ctakes.assertion.medfacts.cleartk.windowed}}$<br>
 > <br>
 > $\textcolor{gray}{\textsf{// Add the cleartk attribute engines, logging for them as a block }}$<br>
-> $\textcolor{green}{\textbf{add}}$ [StartFinishLogger](ctakes-core#Start-or-Finish-Logger) $\textcolor{purple}{\textbf{LOGGER\\_NAME}}$= $\textcolor{violet}{\textsf{CleartkAnalysisEngine}}$ $\textcolor{purple}{\textbf{LOGGER\\_TASK}}$= $\textcolor{violet}{\textsf{"Assigning Attributes"}}$<br>
+> $\textcolor{green}{\textbf{add}}$ [StartFinishLogger](../core/ctakes-core.md#Start-or-Finish-Logger) $\textcolor{purple}{\textbf{LOGGER\\_NAME}}$= $\textcolor{violet}{\textsf{CleartkAnalysisEngine}}$ $\textcolor{purple}{\textbf{LOGGER\\_TASK}}$= $\textcolor{violet}{\textsf{"Assigning Attributes"}}$<br>
 > $\textcolor{green}{\textbf{addDescription}}$ [PolarityCleartkAnalysisEngineWindowed](ctakes-assertion#Negation-Annotator-(ClearTK))<br>
 > $\textcolor{green}{\textbf{addDescription}}$ $\textcolor{blue}{\textsf{UncertaintyCleartkAnalysisEngineWindowed}}$<br>
 > $\textcolor{green}{\textbf{addDescription}}$ [HistoryCleartkAnalysisEngineWindowed](ctakes-assertion#History-of-ClearTK-Annotator)<br>
 > $\textcolor{green}{\textbf{addDescription}}$ [ConditionalCleartkAnalysisEngineWindowed](ctakes-assertion#ClearTK-Conditional-Annotator)<br>
 > $\textcolor{green}{\textbf{addDescription}}$ [GenericCleartkAnalysisEngineWindowed](ctakes-assertion#Generic-Status-ClearTK-Annotator)<br>
 > $\textcolor{green}{\textbf{addDescription}}$ $\textcolor{blue}{\textsf{SubjectCleartkAnalysisEngineWindowed}}$<br>
-> $\textcolor{green}{\textbf{add}}$ [StartFinishLogger](ctakes-core#Start-or-Finish-Logger) $\textcolor{purple}{\textbf{LOGGER\\_NAME}}$= $\textcolor{violet}{\textsf{CleartkAnalysisEngine}}$ $\textcolor{purple}{\textbf{LOGGER\\_TASK}}$= $\textcolor{violet}{\textsf{"Assigning Attributes"}}$<br>
+> $\textcolor{green}{\textbf{add}}$ [StartFinishLogger](../core/ctakes-core.md#Start-or-Finish-Logger) $\textcolor{purple}{\textbf{LOGGER\\_NAME}}$= $\textcolor{violet}{\textsf{CleartkAnalysisEngine}}$ $\textcolor{purple}{\textbf{LOGGER\\_TASK}}$= $\textcolor{violet}{\textsf{"Assigning Attributes"}}$<br>
 </details>
 
 

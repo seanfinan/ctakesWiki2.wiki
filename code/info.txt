@@ -4,11 +4,13 @@ Many files are empty at this time.  Javadocs need to be added to code.
 
 
 --- main sidebar ---
+<BR><BR>
 
 ### Pipelines
 ...
 [Pipe Bits](Intro to bits ...
 [Example Pipelines](Example Pipelines)
+<BR><BR>
 
 ### cTAKES Code
 [Introduction to Code](Introduction-to-Code)
@@ -21,6 +23,7 @@ Many files are empty at this time.  Javadocs need to be added to code.
 
 
 ---- pipelines sidebar ----
+<BR><BR>
 
 ### Example Pipelines
 [Example Pipelines](Example-Pipelines)
@@ -34,10 +37,12 @@ Many files are empty at this time.  Javadocs need to be added to code.
 
 
 
----- code sidebar ----
+---- code sidebar ----<BR><BR>
+
 ### cTAKES Code Concepts
 [Introduction to Code](Introduction-to-Code)
 [cTAKES Code Concepts](Code-Concepts)
+<BR><BR>
 
 ### cTAKES API
 [Piper API](Piper Files ...
@@ -49,6 +54,7 @@ Many files are empty at this time.  Javadocs need to be added to code.
     [Writer ...
 [Python API]( ...  -> PBJ
 [Python Examples]( ...  -> PBJ
+<BR><BR>
 
 ### Maven Modules
 [Introduction to Modules](Code Modules)
@@ -57,31 +63,37 @@ Many files are empty at this time.  Javadocs need to be added to code.
 [Annotation Property Modules]( ...
 [Relation Modules (relation, temporal, coref)
 [Creating Modules]( ...
+<BR><BR>
 
 ### Java Classes
 [Introduction to Classes]( ...
 [ctakes-core](ctakes-core)
 [ctakes-util](ctakes-util)
+<BR><BR>
 
 ### Python Modules
 [PBJ]( ...
+<BR><BR>
 
 ### Python Classes
 [PBJ]( ...
 
 
 
------ maven modules sidebar -----
+----- maven modules sidebar -----<BR><BR>
+
 ### Maven Modules
 [Introduction to Modules](Maven-Modules)
 [Essential Modules](Essential-Modules)
 [Base NLP Modules](Base-NLP-Modules)
 [Annotation Property Modules]( ...
 [Relation Modules (relation, temporal, coref)
+<BR><BR>
 
 ### Custom Maven Modules
 [Module Creation]( ...
 [Module Extension]( ...
+<BR><BR>
 
 ### Maven Module List
 [ctakes-core]( ...
@@ -89,7 +101,8 @@ Many files are empty at this time.  Javadocs need to be added to code.
 
 
 
------ ctakes-core sidebar -----
+----- ctakes-core sidebar -----<BR><BR>
+
 ### ctakes-core
 [Introduction](Introduction-to-ctakes-core)
 [Pipeline Bits](ctakes-core-Pipeline-Bits)  <- currently ctakes-core.md  Extract/Separate
