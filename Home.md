@@ -79,13 +79,7 @@ git clone https://github.com/apache/ctakes.git
 ```
 mvn clean compile
 ```
-3. [Download](https://sourceforge.net/projects/ctakesresources/files/sno_rx_16ab.zip) the default cTAKES dictionary zip file.
-4. Copy the contents of the zip file to the `resources/org/apache/ctakes/dictionary/lookup/fast` directory.
-
-> [!NOTE]
-> As an alternative to steps 3 and 4, you can use the [UMLS Package Fetcher](cTAKES+UMLS+Package+Fetcher) GUI.
-> Run the class `DictionaryDownloader.java` to launch that tool, or use the `getUmlsDictionary` script if using a full build of cTAKES.
-5. Run the cTAKES default pipeline using the Java class `PiperFileRunner.java`. To use the [Piper File Submitter](Piper+File+Submitter) GUI, run the `PiperRunnerGui.java` class.
+3. Run the cTAKES default pipeline using the Java class `PiperFileRunner.java`. To use the [Piper File Submitter](Piper+File+Submitter) GUI, run the `PiperRunnerGui.java` class.
 > [!NOTE]
 > To run the cTAKES Java classes, the full Java classpath must be configured. Setting up a classpath is beyond the scope of this document.  
 > An integrated development environment (IDE) should set up the classpath for you, please see its documentation.
@@ -105,6 +99,13 @@ mvn clean compile package
 ```
 After packaging, there should be tar and zip files for `apache-ctakes-#.#.#-bin` and ` apache-ctakes-#.#.#-src` in your `ctakes-distribution/target/` directory.
 7. Unzip the `apache-ctakes-#.#.#-bin` into a directory *outside* your cTAKES development area.
+8. [Download](https://sourceforge.net/projects/ctakesresources/files/sno_rx_16ab.zip) the default cTAKES dictionary zip file.
+9. Copy the contents of the zip file to the `resources/org/apache/ctakes/dictionary/lookup/fast` directory.
+
+> [!NOTE]
+> As an alternative to steps 8 and 9, you can use the [UMLS Package Fetcher](cTAKES+UMLS+Package+Fetcher) GUI.
+> Run the class `DictionaryDownloader.java` to launch that tool, or use the `getUmlsDictionary` script if using a full build of cTAKES.
+> Downloading the dictionary is not necessary for the developer build.
 
 
 ## More information
