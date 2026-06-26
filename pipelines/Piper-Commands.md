@@ -6,7 +6,7 @@ divided into five major functions, plus variable use.
   - [Add Last in the Pipeline](#addLast)
   - [Add using a Description](#addDescription)
   - [Add with a Log Message](#addLogged)
-- [Setting a Variable Value](#setting-a-variable-value)
+- [Setting a Parameter Value](#setting-a-parameter-value)
   - [Passing a Value to a Component](#passing-a-value-to-the-component)
   - [Setting a Value for all Components](#set)
   - [Allowing Command Line Specification](#cli)
@@ -64,7 +64,7 @@ For instance, either of the two following directory structures will work for the
 ```
 For each of the cases above, you would set your input directory to *myCorpusDirectory*. 
 You can do this using ```InputDirectory``` or ```-i```. 
-See [Setting a Variable Value](#setting-a-variable-value) below. 
+See [Setting a Parameter Value](#setting-a-parameter-value) below. 
 In the first directory example, cTAKES will take advantage of the subdirectories (*patient_1*, *patient_2*), 
 and during processing it will assign documents to the appropriate patient ID. 
 This can be very useful, as some [Annotation Engine](Annotation+Engines), including output writers, 
@@ -93,7 +93,10 @@ There are four commands that will add components to a pipeline.
 - [add](#add)
 - [addLast](#addlast)
 - [addDescription](#adddescription)
-- [addLogged](#addlogged)
+- [addLogged](#addlogged)  
+
+These four variations of the ```add``` command can be intermixed in the same piper file.
+
 
 ### add
 
@@ -164,7 +167,7 @@ a java method named ```createAnnotatorDescription()```.  This java method exists
 It may be in older annotators, but even when it does exist it is not a preferred manner of creating the annotator. 
 ```addDescription()``` methods are deprecated and will be removed in a future version of cTAKES. 
 The ```addDescription``` command should be used only in rare instances.  
-When it is used, its basic syntax maatches that of the ```add``` command.
+When it is used, its basic syntax matches that of the ```add``` command.
 ```
 addDescription MyAnnotatorA
 ```
@@ -184,27 +187,27 @@ addLogged MyAnnotatorA
 Annotators are executed in the same order in which the ```addLogged``` command appears in the piper file.  
 
 ----
-## Setting a Variable Value
+## Setting a Parameter Value
 
-Pipeline components can often use values to vary their manner of execution. 
-Sometimes specification of these variable values are required, 
+Pipeline components can often use parameters to vary their manner of execution. 
+Most parameters are optional, but sometimes specification of parameter values are required, 
 such as the input directory for the default collection reader [File Tree Reader](ctakes-core#File-Tree-Reader). 
 
-Values can be specified in three ways.  The simplest is by  
-- [Passing a Value to the Component](#passing-a-value-to-the-component)  
-There are also two piper commands that facilitate the setting of variable values:
+Parameter values can be specified in three ways.  The simplest is by  
+- [Passing a Parameter to the Component](#passing-a-parameter-to-the-component)  
+There are also two piper commands that facilitate the setting of parameter values:
 - [set](#set)
 - [cli](#cli)  
-One more method to set a value is by
+One more method to set a parameter value is by
 - [Using an Environment Variable](#using-an-environment-variable)
 
-Once set, variable values will be used by pipeline components. 
-In addition to variable values being passed explicitly to components, 
+Once set, parameter values will be used by pipeline components. 
+In addition to parameter values being passed explicitly to components, 
 [variable value substitution](#Using-Variable-Value-Substitution) can be used within piper commands.
 
 
-### Passing a Value to the Component
-Values of variables can be passed directly to the component as a named parameter on the ```reader``` or ```add``` line.
+### Passing a Parameter to the Component
+Values of parameters can be passed directly to the component as a named parameter on the ```reader``` or ```add``` line.
 For instance, to set the input directory to *my_directories/input_directory* for a reader named *MyDocumentReader*, 
 add this line to your piper file:
 ```
@@ -219,12 +222,12 @@ Text values that require a space should be surrounded by double-quotes:
 reader MyDocumentReader InputDirectory="my directories/input directory"
 ```
 Specification of an integer is simple and requires no special formatting.
-For instance, to add an annotator *MyAnnotatorA* with an integer value for variable *Y*, use the following line:
+For instance, to add an annotator *MyAnnotatorA* with an integer value for parameter *Y*, use the following line:
 ```
 add MyAnnotatorA Y=3
 ```
 Specifying an array requires a comma between each array element.
-For instance, to add an annotator *MyAnnotatorA* with an array value for variable *Z*, use the following line:
+For instance, to add an annotator *MyAnnotatorA* with an array value for parameter *Z*, use the following line:
 ```
 add MyAnnotatorA Z=array,of,values
 ```
@@ -240,8 +243,8 @@ add MyAnnotatorA X="not an array, just text"
 ```
 
 Values can be passed using multiple parameters on the same line. 
-For instance, to add an annotator *MyAnnotatorA* with a text value for variable *X*, an integer value for variable *Y*, 
-and an array value for variable *Z*, the following lines will work:
+For instance, to add an annotator *MyAnnotatorA* with a text value for parameter *X*, an integer value for parameter *Y*, 
+and an array value for parameter *Z*, the following line will work:
 ```
 add MyAnnotatorA X=some_text Y=3 Z=array,of,values
 ```
@@ -249,11 +252,11 @@ add MyAnnotatorA X=some_text Y=3 Z=array,of,values
 
 ### set
 
-Specifying more than one value on a single line can lead to long lines that are difficult to read. For instance:
+Specifying more than one parameter on a single line can lead to long lines that are difficult to read. For instance:
 ```
 add MyAnnotatorA X=some_text Y=3 Z=array,of,values Z1=array,of,"multiple values" X1="not an array, just text"
 ```
-To increase readability, you can use the ```set``` command to specify variable values for all following components. 
+To increase readability, you can use the ```set``` command to specify parameter values for all following components in the pipeline. 
 For instance, the following commands achieve the same result as the command line above:
 ```
 set Z=array,of,values
@@ -261,11 +264,11 @@ set Z1=array,of,"multiple values"
 set X1="not an array, just text"
 add MyAnnotatorA X=some_text Y=3
 ```
-
-In addition to decreasing length of a single lines in a piper file, the ```set``` command can save space on multiple following lines. 
-This is because once a variable is set, that value is used by every following component. 
-For instance, if *AnnotatorA*, *AnnotatorB*, and *AnnotatorC* all use a variable named *commonX*, and you want to use the value 
-*same_value* for each.  Instead of using the repetitive lines:
+In addition to decreasing length of a (difficult to read) line in a piper file, 
+the ```set``` command can save space on following lines. 
+This is because once a parameter value is set, that value is used by every following component. 
+For instance, imagine that *AnnotatorA*, *AnnotatorB*, and *AnnotatorC* all use a parameter named *commonX*, 
+and you want to use the value *same_value* for each annotator.  Instead of using the repetitive lines:
 ```
 add AnnotatorA commonX=same_value
 add AnnotatorB commonX=same_value
@@ -278,8 +281,8 @@ add AnnotatorA
 add AnnotatorB
 add AnnotatorC
 ```
-Variables set as parameters on a line will override values set by a preceding ```set``` command. 
-For instance, if *AnnotatorA*, *AnnotatorB*, and *AnnotatorC* all use a variable named *commonX* and you want to use the value
+Values set using parameters on a line will override values set by a preceding ```set``` command. 
+For instance, if *AnnotatorA*, *AnnotatorB*, and *AnnotatorC* all use a parameter named *commonX* and you want to use the value
 *same_value* for *AnnotatorA* and *AnnotatorC*, but you want to use the value *different_value* for *AnnotatorB*,
 simply set the value specifically for *AnnotatorB*:
 ```
@@ -288,7 +291,8 @@ add AnnotatorA
 add AnnotatorB commonX=different_value
 add AnnotatorC
 ```
-Similar to the ```add``` command, you can specify multiple values on a single line using ```set```.  For instance:
+Multiple parameters can be set on a single line with ```set```, similar to the ```reader``` and ```add``` commands.  
+For instance, a single ```set``` command can set values for parameters *X*, *Y*, and *Z*:
 ```
 set X=some_text Y=3 Z=array,of,values
 ```
@@ -298,21 +302,21 @@ set X=some_text Y=3 Z=array,of,values
 
 The command ```cli``` is an acronym for "command-line interface". 
 That full name gives a hint as to what it does.
-```cli``` allows you to specify the value of a variable on the command line of a terminal or in a shell script 
+```cli``` allows you to specify the value of a parameter on the command line of a terminal or in a shell script 
 by passing the value as a parameter to the command used to run the piper file.  As a reference:
 ```shell
 RunPiperFile -p MyPiper -m some_text
 ```
-To use the ```cli``` command you need to know the name of the variable, 
-just as you would to pass the value to a component or to use the ```set``` command. 
-Decide upon the name of a parameter that you would like to pass on the command line. 
-Then you can use ```cli``` to inform cTAKES that the parameter names are equal. 
-For instance, to indicate that you want to set the piper parameter *myParameter* to be set using the parameter *m* 
-on the command line, you would use the line:
+To use the ```cli``` command you need to know the name of the parameter, 
+just as you would to pass the parameter to a component or to use the ```set``` command. 
+Decide upon a character representative of a parameter that you would like to pass on the command-line. 
+Then you can use ```cli``` to inform cTAKES that the character and parameter name are equal. 
+For instance, to indicate that you want to set the piper parameter *myParameter* to be set using the command-line parameter *m* 
+on the command-line, you would use the piper line:
 ```
 cli myParameter=m
 ```
-Then, to set the value of *myParameter* to *some_text* on the command line, (using the RunPiperFile script):
+Then, to set the value of *myParameter* to *some_text* on the command-line, (using the RunPiperFile script):
 ```shell
 RunPiperFile -p MyPiper -m some_text
 ```
@@ -322,31 +326,32 @@ Note the use of a single dash before the parameter character, ```-m```.
 There are currently 3 reserved letters that cannot be used with ```cli```: *p*, *i*, and *o*,
 which stand for "PiperFile", "InputDirectory" and "OutputDirectory". 
 Any other lower-case character can be used with the ```cli``` command, and as ```cli``` is case-sensitive, 
-any upper-case character can also be used. Just as with the ```add``` and ```set``` commands, 
-multiple parameters can be set on a single line:
+any upper-case character can also be used, making *P*, *I*, and *O* available. 
+Just as with the ```reader```, ```add```, and ```set``` commands, multiple parameters can be set on a single line:
 ```
 cli myParameter=m myOtherParameter=M
 ```
 
 Should a single character not suffice for a command-line parameter name, you can specify a word instead. 
 There are two requirements that must be met for this to work.
-1. You must use the parameter prefix *++* instead of the normal prefix *-*.
-2. You must add the word-length *++* parameter after all character-length *-* parameters on the command line.
-For instance, to simply set the component parameter *myParameter* on the command line with *myParameter*, 
+1. You must use the parameter prefix *++* instead of the normal prefix *-* on the command-line.
+2. You must add the word-length *++* parameter after all character-length *-* parameters on the command-line.  
+
+For instance, to set the component parameter *myLongParameter* on the command line with *myParm*, 
 use this line in the piper file:
 ```
-cli myLongParameter=myParameter
+cli myLongParameter=myParm
 ```
 and this on the command line:
 ```shell
-RunPiperFile -p MyPiper ++myParameter some_text
+RunPiperFile -p MyPiper ++myParm some_text
 ```
 
 
 ### Using an Environment Variable
 
-Any system environment variable with the same name as a component's variable will be used, 
-unless it is overridden by a value specified with ```add```, ```set```, or  ```cli```.
+Any system environment variable with the same name as a component's parameter will be used, 
+unless it is overridden by a value specified by a ```reader```, ```add```, ```set```, or  ```cli``` command.
 For instance, if you have a system environment variable named *myParameter*, 
 cTAKES will use its value as it would any value specified in a piper file.
 
@@ -354,15 +359,14 @@ cTAKES will use its value as it would any value specified in a piper file.
 ## Loading an external Piper File
 
 cTAKES has many pipelines, such as the [Default Clinical Pipeline](Introduction-to-Pipelines#Default-Clinical-Pipeline), 
-that are actually comprised of smaller pipelines all working in order. 
+that are actually comprised of smaller pipelines inserted in order. 
 This is achieved using the ```load``` command, followed by the name of a piper file.
-For example, from part of the [DefaultFastPipeline](https://github.com/apache/ctakes/blob/main/ctakes-clinical-pipeline/src/user/resources/org/apache/ctakes/clinical/pipeline/DefaultFastPipeline.piper) 
-piper file:
+For example, an excerpt of the [DefaultFastPipeline](https://github.com/apache/ctakes/blob/main/ctakes-clinical-pipeline/src/user/resources/org/apache/ctakes/clinical/pipeline/DefaultFastPipeline.piper) piper file:
 ```
 // Add Chunkers
 load ChunkerSubPipe
 
-// Default fast dictionary lookup
+// Add fast dictionary lookup NER
 load DictionarySubPipe
 
 // Add Cleartk Entity Attribute annotators
@@ -372,34 +376,36 @@ You can see that three other piper files are loaded:
 * [ChunkerSubPipe](https://github.com/apache/ctakes/blob/main/ctakes-chunker/src/user/resources/org/apache/ctakes/chunker/pipeline/ChunkerSubPipe.piper) 
 * [DictionarySubPipe](https://github.com/apache/ctakes/blob/main/ctakes-dictionary-lookup-fast/src/user/resources/org/apache/ctakes/dictionary/lookup/fast/pipeline/DictionarySubPipe.piper)
 * [AttributeCleartkSubPipe](https://github.com/apache/ctakes/blob/main/ctakes-assertion/src/user/resources/org/apache/ctakes/assertion/pipeline/AttributeCleartkSubPipe.piper)
-Piper files are executed in the order that they are added to the pipeline with the ```load``` command.
+Piper file commands are executed in the order that they are inserted into the pipeline with the ```load``` command.
 
 ---
 ## Specifying a Directory or Package
 
-To find external resources like and [Annotation Engine](Annotation+Engines), piper file or resource file, 
+To find external resources like an [Annotation Engine](Annotation+Engines), piper file or resource file, 
 you may need to specify a Java package or directory in which the resource resides. 
 This can be done directly with the value, such as with the location of **FinishedLogger** in the [DefaultFastPipeline](https://github.com/apache/ctakes/blob/main/ctakes-clinical-pipeline/src/user/resources/org/apache/ctakes/clinical/pipeline/DefaultFastPipeline.piper):
 ```
 // Log run time stats and completion
 addLast util.log.FinishedLogger
 ```
-In this case, cTAKES does not automatically know where to find **FinishedLogger**, but we tell it to look in **util.log**. 
+In the above case, cTAKES does not automatically know where to find **FinishedLogger**, 
+but we tell it to look in **util.log**, which is where it resides in the cTAKES code. 
 If we would like to use many [Annotation Engines](Annotation+Engines) in **util.log**, 
 then we can specify it as a known location for cTAKES to search. This is done with the ```package``` command.
-For instance, you can use the ```package``` command to substitute the former for the latter:
+For instance, you can make the following lines simpler:
 ```
 add myCustomLocation.forThings.MyAnnotatorA
 add myCustomLocation.forThings.MyAnnotatorB
 add myCustomLocation.forThings.MyAnnotatorC
 ```
+by using the ```package``` command:
 ```
 package myCustomLocation.forThings
 add MyAnnotatorA
 add MyAnnotatorB
 add MyAnnotatorC
 ```
-In the second example, cTAKES has been informed that things might be located in *myCustomLocation.forThings*, 
+In the second example, cTAKES has been informed that resources might be located in *myCustomLocation.forThings*, 
 so it will search there if it cannot find them elsewhere. 
 The ```package``` command also works for directories and facilitates specification of things like piper files. 
 You can have multiple package specifications, they will all be searched.  
@@ -408,18 +414,20 @@ You can have multiple package specifications, they will all be searched.
 ---
 ## Using Variable Value Substitution
 
-Many variables are automatically used by [Collection Reader](Collection+Readers) and [Annotation Engine](Annotation+Engines) components,
+Many parameter values are automatically used by [Collection Reader](Collection+Readers) and [Annotation Engine](Annotation+Engines) components,
 such as ```InputDirectory``` with the [File Tree Reader](ctakes-core#File-Tree-Reader).
-You can also use a variable anywhere (after it is set) within the piper file.
-It is quite simple to do this, just use the name of the variable preceded by a dollar sign (**$**).
-For instance, you can use [set](#set) or [cli](#cli) to set the value of a variable with the name *usefulDirectory*,
-and reuse it in your piper file by [passing a value to the component](#passing-a-value-to-the-component):
+You can also use a parameter name as a variable anywhere (after it is set) within the piper file.
+To do this, use the name of the parameter preceded by a dollar sign (**$**).
+For instance, you can use [set](#set) or [cli](#cli) to set the value of a parameter with the name *usefulDirectory*,
+and reuse it as a variable for parameters with different names in your piper file by [passing a value to the component](#passing-a-value-to-the-component):
 ```
+set usefulDirectory=my/useful/directory
 reader MyDocumentReader InputDirectory=$usefulDirectory
 add MyAnnotatorA Y=$usefulDirectory
 ```
 You can have characters before or after the variable, for instance:
 ```
+set usefulDirectory=my/useful/directory
 reader MyDocumentReader InputDirectory=$usefulDirectory/myCorpusDirectory
 add MyAnnotatorA Y=$usefulDirectory/myModelDirectory
 add MyAnnotatorB Z=almost_named_like_$usefulDirectory

@@ -14,7 +14,7 @@
   - [Piper Commands](Piper-Commands)
   - [Setting a Collection Reader](Piper-Commands#Setting-a-Collection-Reader)
   - [Adding an Annotator](Piper-Commands#adding-an-annotator)
-  - [Setting Variable Values](Piper-Commands#setting-a-variable-value)
+  - [Setting Parameter Values](Piper-Commands#setting-a-parameter-value)
   - [Loading external Piper Files](Piper-Commands#loading-an-external-piper-file)
   - [Specifying Folders/Packages](Piper-Commands#specifying-a-directory-or-package)
   - [Using Variable Value Substitution](Piper-Commands#Using-Variable-Value-Substitution)
